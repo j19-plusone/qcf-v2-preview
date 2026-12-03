@@ -19,3 +19,5 @@ Life remembrance update: **2026-11-02 (Europe/Zurich)**. Homepage links to war-r
 Population reel update: **2026-11-02 (Europe/Zurich)**. Ten digits roll on first visibility, settling on the existing 8,300,000,000 estimate in about 3 seconds. Static fallback and reduced-motion support; no live population claim.
 
 News update: **2026-11-05 (Europe/Zurich)** — Nature ancient-DNA brief published under Civilisation Architect Jessica Sage. See `docs/EDITORIAL_POLICY.md` for the weekly life-sciences publishing policy.
+
+News update: **2026-12-03 (Europe/Zurich)** — Nature Genetics mitochondrial-DNA brief published under Civilisation Architect Jessica Sage at `life-sciences-brief-20261203.html`.
