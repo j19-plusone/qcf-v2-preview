@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build the QCF Briefs section (briefs.html + brief-<cat>-<YYYYMMDD>.html + data/briefs/briefs.json)
-and refresh the Quantum Energy and Civilization University column listings.
+and refresh the Life Sciences, Quantum Energy and Civilization University column listings.
 from data/briefs/src/<cat>/<YYYYMMDD>.zh.json and the matching .en.json translation.
 Bilingual text is emitted as data-zh / data-en attributes so the site-wide language selector
 in assets/app.js switches it; other site languages fall back to English plus a machine-translation link.
@@ -26,6 +26,8 @@ CATS = {
 
 # Column pages that list one category's weekly briefs (summary-only teasers).
 PILLARS = {
+ 'biogene': dict(page='life-sciences.html',
+   href_zh='在生命科学专栏查看 →', href_en='View in the Life Sciences column →'),
  'qe-rwa': dict(page='quantum-energy-briefs.html',
    href_zh='在量子能源专栏查看 →', href_en='View in the Quantum Energy column →'),
  'edu': dict(page='civilization-university.html',
@@ -303,10 +305,32 @@ def build_university_page(items):
     open(dest, 'w', encoding='utf-8').write('\n'.join(o))
     return dest
 
+
+def biogene_weekly_section(items):
+    parts = ['<section class="alt" id="weekly-biogene"><div class="reading-width">',
+             '<div class="eyebrow">QCF-L · WEEKLY BRIEFS</div>',
+             bi('h2', '人类生物基因周报', 'Human Bio-Gene Weekly Briefs'),
+             bi('p', '公开页面仅提供摘要。点击进入各期页面查看条目标题与来源，并可索取全文 PDF。按发布时间倒序排列。',
+                'Public pages show summaries only. Open an edition for item titles and sources, and to request the full PDF. Newest first.', 'mute')]
+    for x in items:
+        kz, ke = ('日报', 'Daily') if x['date'] < '2026-11-06' else ('周报', 'Weekly')
+        parts.append(
+            f'<a class="brief-row" href="{x["href"]}"><div><time datetime="{x["date"]}" class="small mute">{x["date"]} · <span data-zh="{x["items"]} 条 · {kz}" data-en="{x["items"]} items · {ke}">{x["items"]} 条 · {kz}</span></time>'
+            + bi('h3', x['title_zh'], x['title_en'])
+            + bi('p', x['summary_zh'], x['summary_en'], 'clamp')
+            + '</div></a>'
+        )
+    parts.append('<p style="margin-top:28px"><a class="btn ghost" href="briefs.html#biogene" data-zh="查看全部简报分类 →" data-en="View all brief categories →">查看全部简报分类 →</a></p>')
+    parts.append('</div></section>')
+    return '\n'.join(parts)
+
+bio_items = [x for x in index if x['category'] == 'biogene']
 qe_items = [x for x in index if x['category'] == 'qe-rwa']
 edu_items = [x for x in index if x['category'] == 'edu']
+replace_marked(os.path.join(ROOT, 'life-sciences.html'), 'QCF_WEEKLY_BRIEFS:biogene', biogene_weekly_section(bio_items))
 replace_marked(os.path.join(ROOT, 'quantum-energy-briefs.html'), 'QCF_WEEKLY_BRIEFS:qe-rwa', qe_weekly_section(qe_items))
+replace_marked(os.path.join(ROOT, 'index.html'), 'QCF_PILLAR_LATEST:biogene', latest_block(bio_items[0]) if bio_items else '')
 replace_marked(os.path.join(ROOT, 'index.html'), 'QCF_PILLAR_LATEST:qe-rwa', latest_block(qe_items[0]) if qe_items else '')
 replace_marked(os.path.join(ROOT, 'index.html'), 'QCF_PILLAR_LATEST:edu', latest_block(edu_items[0]) if edu_items else '')
 build_university_page(edu_items)
-print('updated pillar listings: qe-rwa', len(qe_items), '; edu', len(edu_items))
+print('updated pillar listings: biogene', len(bio_items), '; qe-rwa', len(qe_items), '; edu', len(edu_items))

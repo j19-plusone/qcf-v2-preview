@@ -1,0 +1,78 @@
+{
+ "coverage": "Global developments from 27 November to 4 December 2026",
+ "summary": "This week's eight items follow three threads: faster review and market access for cell and gene therapies; population genomics and artificial intelligence moving into clinical use; and clinical genetic testing being adopted in public health systems. China's National Medical Products Administration issued a notice allowing eligible cell and gene therapy products to enter a 30-day review channel for innovative-drug clinical trials, and shortening the review timeline for certain supplementary applications from 200 working days to 130. A team led by Shao Zhiming, Jiang Yizhou and Xiao Yi at Fudan University Shanghai Cancer Center published in Science an AI digital-pathology study that defined five tumour-border ecosystems in 465 cases of triple-negative breast cancer; adding border information improved five-year recurrence-risk prediction by 13.6 percentage points compared with models using only tumour-interior features. In the United States, researchers at the University of Wisconsin–Madison and Johns Hopkins University published in Nature Genetics a recombination map and a haplotype panel of 3,202 people based on the complete T2T-CHM13 reference genome; Latus Bio of Philadelphia and Boston announced that the US FDA had cleared the investigational new drug (IND) application for its Huntington's disease gene-therapy candidate LTS-201. In Europe, Undara Bio, a Barcelona company in which the Spanish National Cancer Research Centre holds a stake, closed a €4.15 million seed round to advance cell immunotherapy for glioblastoma; NHS England announced a circulating-tumour-DNA genomic test for an estimated 4,000 patients a year with cancer of unknown primary; and a team at the Swiss Federal Institute of Technology Lausanne published the generative AI model LUNA in Nature Methods. Internationally, Japan's Ministry of Health, Labour and Welfare approved Kyowa Kirin's Libmeldy (atidarsagene autotemcel) as the country's first regenerative-medicine product for metachromatic leukodystrophy.",
+ "items": [
+  {
+   "region": "China",
+   "tag": "",
+   "title": "China's NMPA streamlines review of cell and gene therapy products: eligible candidates may use a 30-day clinical-trial channel",
+   "what": "China Food and Drug News reported on 2026-12-04 that the NMPA website had that day published the Announcement on Optimising the Review and Approval of Cell and Gene Therapy Products (Announcement No. 115 of 2026, dated 2026-12-02), effective from the date of issuance. The notice encourages clinically valuable research in cancer, rare diseases, major chronic diseases and genetic diseases, and encourages global simultaneous development and international multicentre trials in China. Eligible products may be placed in the 30-day review channel for innovative-drug clinical trials. Marketing applications that are included in a special programme and show clear clinical value, and other qualifying applications, will be placed on the priority-review list. For supplementary applications included in the special programme as a major change to the manufacturing process of an already marketed product, and that require registration inspection, the review timeline is shortened from 200 working days to 130. The Centre for Drug Evaluation will support priority products through the special programme, including Type I consultation meetings and earlier acceptance services.",
+   "why": "This is a dedicated optimisation of China's review mechanism for cell and gene therapies, shortening the time to clinical entry and for some post-approval changes. It may speed domestic development and the conduct of international multicentre trials in China. Which products actually enter the 30-day channel will still depend on later implementing rules and case-by-case review.",
+   "src": "NMPA (2026-12-02); China Food and Drug News (2026-12-04)",
+   "url": "https://www.cnpharm.com/c/2026-12-04/1111903.shtml"
+  },
+  {
+   "region": "China",
+   "tag": "",
+   "title": "Fudan University Shanghai Cancer Center team in Science: AI digital pathology defines five border types in triple-negative breast cancer, improving five-year recurrence prediction by 13.6 percentage points",
+   "what": "Fudan University News reported on 2026-11-27 that, in the early hours of 27 November Beijing time, the team of Shao Zhiming, Jiang Yizhou and Xiao Yi at Fudan University Shanghai Cancer Center had published a first-release paper in Science (DOI: 10.1126/science.aei6252). The study included 465 patients with triple-negative breast cancer and used artificial intelligence, together with 350 whole-slide pathology images and other data, to identify the border where tumour meets surrounding tissue and to define five border ecosystems. In an independent cohort, adding border information improved the performance of five-year recurrence-risk prediction by 13.6 percentage points compared with conventional models that used only tumour-interior features. Immune-infiltrated borders tended to have a better prognosis, while tumour–adipose and tumour–stromal borders pointed to a higher risk of recurrence. The paper also reported preclinical evidence that targeting CD36 suppressed tumour growth in mouse models. Triple-negative breast cancer accounts for about 20–25% of breast cancers.",
+   "why": "Outcomes in triple-negative breast cancer vary widely. The study links border types that can be recognised on routine pathology slides with recurrence risk, and reports a quantified improvement in an independent validation. The findings remain research-stage and do not replace current clinical standards.",
+   "src": "Science (2026-11-27, first release); Fudan University News (2026-11-27)",
+   "url": "https://www.science.org/doi/10.1126/science.aei6252"
+  },
+  {
+   "region": "United States",
+   "tag": "",
+   "title": "Nature Genetics: a haplotype panel of 3,202 people based on the complete T2T-CHM13 reference genome cuts genotyping errors by 38%",
+   "what": "An open-access technical report in Nature Genetics on 2026-12-03, by Donna M. Werling of the University of Wisconsin–Madison, Rajiv C. McCoy of Johns Hopkins University and colleagues, presents a recombination map based on the complete T2T-CHM13 human reference genome and a phased haplotype reference panel from 3,202 samples in the 1000 Genomes Project. Compared with the earlier GRCh38 1000 Genomes panel, alignment to T2T-CHM13 reduced genotyping errors by 38% and phasing switch errors by 16%, with the largest improvements on the X chromosome and at loci flanking disease-associated copy-number variants. On downsampled genomes from the Simons Genome Diversity Project, SNP imputation accuracy rose by 6.3%. The authors note that T2T-CHM13 fills in about 200 megabases of sequence that earlier references left unresolved. The recombination map and haplotype panel have been released publicly.",
+   "why": "Genome-wide association studies, rare-disease analysis and genotype inference in diverse populations all depend on reference panels. The resource shows that moving to a complete reference can systematically cut errors, especially in regions that were previously hard to handle.",
+   "src": "Nature Genetics (2026-12-03)",
+   "url": "https://www.nature.com/articles/s41588-026-02860-z"
+  },
+  {
+   "region": "United States",
+   "tag": "",
+   "title": "Latus Bio: FDA clears the IND for investigational Huntington's disease gene therapy LTS-201, with a Phase 1/2 trial planned",
+   "what": "Latus Bio announced on 2026-12-02 that the US Food and Drug Administration had cleared the investigational new drug (IND) application for its gene-therapy candidate LTS-201. This is the company's second gene-therapy programme to receive IND clearance (the earlier one is LTS-101). The company said LTS-201 is intended to be the first clinical-stage investigational therapy directed at the MSH3 protein, which has been linked to the course of Huntington's disease, and that it plans a Phase 1/2 trial in early symptomatic patients, with dosing to begin shortly. It said more than 100,000 patients live with Huntington's disease in major gene-therapy markets, and that no disease-modifying therapy has yet been approved. Related preclinical work was published in Nature Communications on 2026-10-28. The candidate has not been approved for marketing by any regulator, and its safety and efficacy have not been established.",
+   "why": "This is a notable US regulatory milestone this week for gene therapy: clearance to enter human trials, still well short of a marketing approval. Efficacy cannot be extrapolated from the announcement.",
+   "src": "Latus Bio / Business Wire (2026-12-02); BioSpace",
+   "url": "https://www.latusbio.com/news-publications"
+  },
+  {
+   "region": "Europe",
+   "tag": "",
+   "title": "Spanish National Cancer Research Centre takes a stake in Undara Bio: a €4.15 million seed round to advance cell immunotherapy for glioblastoma",
+   "what": "The Spanish National Cancer Research Centre (CNIO) announced on 2026-11-27 that it had taken an equity stake in a new Barcelona spin-off, Undara Bio. The company was incubated by CNIO, the Hospital del Mar Research Institute and Banc de Sang i Teixits. It is the fourth company in which CNIO holds a stake. Its first goal is to take a cell-based immunotherapy for glioblastoma into clinical evaluation. The company announced the close of a €4.15 million seed round led by Invivo Partners, with participation from the Institut Català de Finances and Banco Sabadell's BStartup. CNIO notes that glioblastoma is the most common primary malignant brain tumour in adults, that median overall survival remains about 15 to 16 months, and that fewer than 5% of patients survive five years.",
+   "why": "This is a clear European example this week of financing and technology transfer in cell therapy for solid tumours, still at a stage before formal clinical evaluation.",
+   "src": "CNIO (2026-11-27)",
+   "url": "https://www.cnio.es/en/news/cnio-strengthens-its-commitment-to-cell-based-immunotherapy-for-solid-tumours-with-an-equity-stake-in-new-spin-off-undara-bio/"
+  },
+  {
+   "region": "Europe",
+   "tag": "",
+   "title": "NHS England rolls out a circulating-tumour-DNA genomic test for cancer of unknown primary, with about 4,000 patients a year eligible",
+   "what": "NHS England announced on 2026-11-30 that, in what it described as a world-first arrangement in its system, an estimated 4,000 patients a year in England with cancer of unknown primary (CUP) may be eligible for a genomic blood test. The test analyses circulating tumour DNA in the blood to suggest where the cancer may have started and to find genetic changes that could help match patients to more personalised treatment. The test was added to the National Genomic Test Directory in July and is now available to eligible patients across England through the NHS Genomic Medicine Service. A patient's cancer doctor arranges testing after discussion by a specialist team, and blood can be taken at local hospitals. The NHS said it delivers more than 840,000 genomic tests a year, including over 520,000 tests for cancer.",
+   "why": "This is a case of a public health system putting a blood-based genomic test into the routine pathway for cancer of unknown primary. It may shorten the time to targeted treatment or a trial for some patients, and it provides comparable figures on service scale.",
+   "src": "NHS England (2026-11-30)",
+   "url": "https://www.england.nhs.uk/2026/11/nhs-rolls-out-world-first-blood-testing-mystery-cancers/"
+  },
+  {
+   "region": "Europe",
+   "tag": "",
+   "title": "EPFL in Nature Methods: generative AI model LUNA reconstructs tissue spatial structure from expression profiles",
+   "what": "An open-access paper in Nature Methods on 2026-12-01, by Maria Brbić, Gioele La Manno and colleagues at the Swiss Federal Institute of Technology Lausanne (EPFL), introduces LUNA, a generative AI model that learns spatial priors from existing spatially resolved transcriptomics data and reconstructs tissue architecture from the gene-expression profiles of dissociated cells. The work was validated on a mouse-brain spatially resolved transcriptomics atlas of more than 1.2 million cells, and was used to infer the spatial locations of cells in a mouse central-nervous-system single-cell expression atlas and to impute the locations of nuclei missing from another spatial dataset. The model also showed an ability to generalise to previously unseen cell types in the atlas and to pathological samples from a mouse model of Parkinson's disease.",
+   "why": "Single-cell expression data usually lose positional information, while spatial assays often measure only a limited set of genes. The study reports a public validation at scale, showing that AI can in some settings recover spatial information. It remains a research method, not a clinical product.",
+   "src": "Nature Methods (2026-12-01); EPFL",
+   "url": "https://www.nature.com/articles/s41592-026-03332-2"
+  },
+  {
+   "region": "International / other",
+   "tag": "",
+   "title": "Japan approves Libmeldy: the country's first regenerative-medicine product for metachromatic leukodystrophy",
+   "what": "Kyowa Kirin announced on 2026-11-30 that it had that day received manufacturing and marketing approval from Japan's Ministry of Health, Labour and Welfare for Libmeldy (Japanese product name リブメルディ intravenous infusion; non-proprietary name atidarsagene autotemcel; development code OTL-200). It is Japan's first regenerative-medicine product for specified types of metachromatic leukodystrophy (MLD), a one-time hematopoietic stem-cell gene therapy, indicated for patients who meet the criteria with pre-symptomatic late-infantile MLD, pre-symptomatic early-juvenile MLD, or early symptomatic early-juvenile MLD. The product was previously approved in Europe in 2020, in the United States in 2024 (brand name Lenmeldy) and in Saudi Arabia in 2026, and was developed by Orchard Therapeutics, a wholly owned subsidiary of Kyowa Kirin. Citing published literature, the company said MLD occurs in about 1 in 100,000 births; estimated mortality is 50% five years after onset in the late-infantile form and 44% ten years after onset in the juvenile form.",
+   "why": "This is a clear gene-therapy marketing approval in the Asia-Pacific region this week, extending access to a product already approved in Europe and the United States, and underscoring the importance of early diagnosis and referral for rare-disease gene therapy.",
+   "src": "Kyowa Kirin (2026-11-30); MHLW notice",
+   "url": "https://www.kyowakirin.co.jp/pressroom/news_releases/2026/pdf/20261130_01.pdf"
+  }
+ ]
+}
