@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T18:26+01:00",
+ "generated": "2026-12-04T10:47+01:00",
  "categories": {
   "biogene": {
    "zh": "人类生物基因",
@@ -15,6 +15,28 @@
   }
  },
  "briefs": [
+  {
+   "category": "qe-rwa",
+   "date": "2026-12-04",
+   "href": "brief-qe-rwa-20261204.html",
+   "title_zh": "量子能生态 RWA周报 · 2026年12月4日",
+   "title_en": "Quantum Energy & RWA Weekly Brief · 4 December 2026",
+   "summary_zh": "本周量子能源侧的主线是“量子传感与量子安全进入电网工程现场”：南方电网首台基于里德堡原子的局部放电量子传感装置在佛山 110 千伏变电站带电运行（12 月 1 日），深圳供电局建成电力行业首张量子加密“IP+OTN”通量密一体专网（12 月 3 日）；国网安徽电力牵头的新型电力系统量子态势感知项目入选国家发展改革委首批 136 项标志性重大应用场景，计划部署量子感知终端超过 1000 套（12 月 2 日），“新型电力系统量子精密测量标准化试点”同时入选 2026 年度国家标准化试点（12 月 3 日）；韩国 KQC 与韩电旗下 KEPCO KDN 公布量子计算与后量子密码合作备忘录（12 月 3 日）。瑞士 FINMA《2026 风险监测报告》（12 月 2 日）将量子计算列为推高网络风险的因素之一，路透社报道其指出许多机构尚无向抗量子加密迁移的具体计划。聚变侧，欧盟委员会 12 月 2 日发布首份《欧盟聚变战略》，提出两项新战略基础设施、1.5 亿欧元公私伙伴关系（至 2027 年）与 4000 万欧元 EIC 聚变挑战。RWA 侧，港交所在 Core Climate 完成代币化碳信用结算试点（12 月 2 日）；上周追踪的美国 SEC 主席 Atkins 表示将在未来数月推进代币化证券的正式规则制定（12 月 3 日），能源代币化公司 JusToken 完成 1000 万美元融资（12 月 2 日）。本周仍未见经核实的大型能源资产 RWA 新发行。",
+   "summary_en": "The main thread on the quantum-energy side this week is \"quantum sensing and quantum security entering grid engineering sites\": China Southern Power Grid's first Rydberg-atom-based partial discharge quantum sensing device went into live operation at a 110 kV substation in Foshan (1 December), and Shenzhen Power Supply Bureau built the power industry's first quantum-encrypted \"IP+OTN\" integrated private network (3 December); State Grid Anhui Electric Power's quantum situational awareness project for new-type power systems, which it leads, was selected among the National Development and Reform Commission's first batch of 136 landmark major application scenarios, planning to deploy more than 1,000 quantum sensing terminals (2 December), while the \"standardisation pilot for quantum precision measurement in new-type power systems\" was also selected as a 2026 national standardisation pilot (3 December); Korea's KQC and KEPCO KDN, a KEPCO subsidiary, announced a memorandum of understanding on quantum computing and post-quantum cryptography (3 December). Switzerland's FINMA Risk Monitor 2026 (2 December) lists quantum computing as a factor raising cyber risk, and Reuters reported that it notes many institutions have no concrete plans to migrate to quantum-resistant encryption. On fusion, the European Commission published the first EU Fusion Strategy on 2 December, proposing two new strategic infrastructures, a €150 million public-private partnership (to 2027) and a €40 million EIC fusion challenge. On RWA, HKEX completed a tokenised carbon credit settlement pilot on Core Climate (2 December); the US SEC Chair Atkins, tracked last week, said the SEC will advance formal rulemaking on tokenised securities in the coming months (3 December), and energy tokenisation company JusToken completed a US$10 million funding round (2 December). No verified new large-scale energy-asset RWA issuance was seen this week either.",
+   "items": 8,
+   "english": true
+  },
+  {
+   "category": "edu",
+   "date": "2026-12-04",
+   "href": "brief-edu-20261204.html",
+   "title_zh": "文明大学国际教育周报 · 2026年12月4日",
+   "title_en": "Civilization University · International Education Weekly Brief · 4 December 2026",
+   "summary_zh": "本周国际教育有三条主线。第一，英语国家留学成本与政策继续收紧或悬而未决：英国自11月30日起提高学生签证生活费证明标准（伦敦每月 £1,570、其他地区 £1,203）；澳大利亚自11月28日起对多数境内学生签证申请加收 1,500 澳元，境内续签总费用升至 4,000 澳元、毕业生工作签证达 7,250 澳元；美国参议院 12月2日以 46–52 否决推进推翻留学生“固定停留期限”规则的决议，目前学生仍受法院撤销该规则的裁决保护，但 DHS 可能上诉。第二，中国与欧亚伙伴的高等教育合作继续推进：中哈在阿斯塔纳论坛上公布联合技术大学计划（最终 1.2 万人规模），教育部副部长任友群会见莱顿大学校长、推动基础科学与交叉学科合作。第三，跨境办学与 AI 学科建设加速：罗马尼亚 UMFST 成为首个在葡萄牙设校区的外国大学（医学英语项目）；纳扎尔巴耶夫大学宣布 2027 年开设 AI 本科与“AI+X”交叉博士；美国蒙大拿大学获 1,500 万美元捐赠，撬动州议会 5,200 万美元拨款，体现“捐赠 + 公共配套”模式。",
+   "summary_en": "International education this week had three main threads. First, study costs and policies in English-speaking countries continued to tighten or remain unsettled: from 30 November the UK raised the living-cost funds requirement for student visas (£1,570 per month in London, £1,203 elsewhere); from 28 November Australia added a A$1,500 charge to most in-country student visa applications, bringing total in-country renewal costs to A$4,000 and the Temporary Graduate (work) visa to A$7,250; on 2 December the US Senate voted 46–52 against advancing a resolution to overturn the rule replacing students' \"duration of status\" with fixed periods of stay. Students remain protected for now by a court ruling that vacated the rule, though DHS may appeal. Second, higher-education cooperation between China and European and Eurasian partners continued: China and Kazakhstan announced a joint technological university plan (eventually 12,000 students) at a forum in Astana, and Vice Minister of Education Ren Youqun met the President of Leiden University to promote cooperation in basic sciences and interdisciplinary fields. Third, cross-border campuses and AI programme building are accelerating: Romania's UMFST became the first foreign university to open a campus in Portugal (English-taught medicine programme); Nazarbayev University announced an AI undergraduate degree and an \"AI+X\" interdisciplinary PhD for 2027; and the University of Montana received a US$15 million gift that unlocked US$52 million in state legislature funding, an example of a \"gift + public matching funds\" model.",
+   "items": 7,
+   "english": true
+  },
   {
    "category": "qe-rwa",
    "date": "2026-11-27",
