@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-03",
+  "title": "A T2T-CHM13 recombination map and globally diverse haplotype reference panel improve phasing and imputation",
+  "venue": "Nature Genetics（开放获取）",
+  "venue_en": "Nature Genetics (open access)",
+  "url": "https://www.nature.com/articles/s41588-026-02860-z",
+  "file": "20261203_NatGenet_T2T_CHM13_Recombination_Map_Haplotype_Panel_Record.md"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Genome-wide analyses identify 240 novel loci for mosaic Y chromosome loss in the Million Veteran Program",
+  "venue": "Nature Communications（开放获取）",
+  "venue_en": "Nature Communications (open access)",
+  "url": "https://www.nature.com/articles/s41467-026-79691-3",
+  "file": "20261203_NatCommun_MVP_mLOY_240_Novel_Loci_Record.md"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Tissue reconstruction with generative AI (LUNA)",
+  "venue": "Nature Methods（开放获取）",
+  "venue_en": "Nature Methods (open access)",
+  "url": "https://www.nature.com/articles/s41592-026-03332-2",
+  "file": "20261201_NatMethods_EPFL_LUNA_Tissue_Reconstruction_Record.md"
+ },
+ {
+  "date": "2026-11-27",
+  "title": "AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer",
+  "venue": "Science (first release)",
+  "venue_en": "Science (first release)",
+  "url": "https://www.science.org/doi/10.1126/science.aei6252",
+  "file": "20261127_Science_Fudan_TNBC_AI_Border_Ecosystems_Record.md"
+ },
+ {
   "date": "2026-11-26",
   "title": "An engineered cohesion system reduces errors in aged mammalian eggs (TALhesin)",
   "venue": "Science",
