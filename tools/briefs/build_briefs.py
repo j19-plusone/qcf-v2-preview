@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Build the QCF Briefs section (briefs.html + brief-<cat>-<YYYYMMDD>.html + data/briefs/briefs.json)
+and refresh the Quantum Energy and Civilization University column listings.
 from data/briefs/src/<cat>/<YYYYMMDD>.zh.json and the matching .en.json translation.
 Bilingual text is emitted as data-zh / data-en attributes so the site-wide language selector
 in assets/app.js switches it; other site languages fall back to English plus a machine-translation link.
@@ -22,6 +23,15 @@ CATS = {
    dzh='追踪国际高等教育政策、学生流动、跨境办学、量子与 AI 人才培养以及高校捐赠动态。',
    den='International higher-education policy, student mobility, transnational education, quantum and AI talent development, and university philanthropy.'),
 }
+
+# Column pages that list one category's weekly briefs (summary-only teasers).
+PILLARS = {
+ 'qe-rwa': dict(page='quantum-energy-briefs.html',
+   href_zh='在量子能源专栏查看 →', href_en='View in the Quantum Energy column →'),
+ 'edu': dict(page='civilization-university.html',
+   href_zh='在量子文明大学专栏查看 →', href_en='View in the Civilization University column →'),
+}
+
 MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December']
 def en_date(d8): return f"{int(d8[6:])} {MONTHS[int(d8[4:6])-1]} {d8[:4]}"
 def zh_date(d8): return f"{d8[:4]}年{int(d8[4:6])}月{int(d8[6:])}日"
@@ -180,6 +190,9 @@ o.append(f'<button class="tab" role="tab" data-cat="permanent" aria-selected="fa
 o.append('<section class="alt"><div class="reading-width">')
 for c, v in CATS.items():
     o.append(f'<div class="panel" id="{c}" data-panel="{c}"><div class="eyebrow">{E(v["eyebrow"])}</div>' + bi('h2', v['zh'], v['en']) + bi('p', v['dzh'], v['den'], 'mute'))
+    pillar = PILLARS.get(c)
+    if pillar:
+        o.append('<p class="small">' + f'<a href="{pillar["page"]}" data-zh="{E(E(pillar["href_zh"]))}" data-en="{E(E(pillar["href_en"]))}">{E(pillar["href_zh"])}</a>' + '</p>')
     for x in [x for x in index if x['category'] == c]:
         o.append(f'<a class="brief-row" href="{x["href"]}"><div><time datetime="{x["date"]}" class="small mute">{x["date"]} · <span data-zh="{x["items"]} 条" data-en="{x["items"]} items">{x["items"]} 条</span></time>' + bi('h3', x['title_zh'], x['title_en']) + bi('p', x['summary_zh'], x['summary_en'], 'clamp') + '</div></a>')
     o.append('</div>')
@@ -190,7 +203,110 @@ for p in perm:
     link = f'<a href="{E(p["url"])}" target="_blank" rel="noopener noreferrer">{tt} ↗</a>' if p['url'] else tt
     o.append(f'<li><time class="small mute" datetime="{p["date"]}">{p["date"]}</time>{link}{venue}</li>')
 o.append('</ol></div>')
-o.append('<p class="note" data-zh="另见：QCF-E 量子科技与量子能生态部署简报（含 PDF 档案）。" data-en="See also: QCF-E quantum technology and quantum energy deployment briefs (with PDF archive).">另见：QCF-E 量子科技与量子能生态部署简报（含 PDF 档案）。</p><p><a class="btn ghost sm" href="quantum-energy-briefs.html" data-zh="打开 QCF-E 简报" data-en="Open QCF-E briefs">打开 QCF-E 简报</a></p>')
+o.append('<p class="note" data-zh="各专栏也会列出对应类别的最新周报摘要：量子能源、量子文明大学。QCF-E 专栏页另保留早期量子科技部署简报档案。" data-en="Each column also lists the latest weekly-brief summaries in its category: Quantum Energy and Civilization University. The QCF-E column page also keeps the earlier quantum-technology deployment archive.">各专栏也会列出对应类别的最新周报摘要：量子能源、量子文明大学。QCF-E 专栏页另保留早期量子科技部署简报档案。</p><p style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn ghost sm" href="quantum-energy-briefs.html" data-zh="打开量子能源专栏" data-en="Open the Quantum Energy column">打开量子能源专栏</a><a class="btn ghost sm" href="civilization-university.html" data-zh="打开量子文明大学专栏" data-en="Open the Civilization University column">打开量子文明大学专栏</a></p>')
 o.append('</div></section>' + TAIL)
 open(os.path.join(ROOT, 'briefs.html'), 'w', encoding='utf-8').write('\n'.join(o))
 print('built', len(index), 'brief pages;', counts, '; permanent', len(perm), '; english', sum(x['english'] for x in index))
+
+def replace_marked(path, name, inner):
+    """Replace the region between <!-- NAME --> and <!-- /NAME -->, keeping the markers."""
+    start, end = f'<!-- {name} -->', f'<!-- /{name} -->'
+    text = open(path, encoding='utf-8').read()
+    if start not in text or end not in text:
+        raise SystemExit(f'missing markers {name} in {path}')
+    pre, rest = text.split(start, 1)
+    _, post = rest.split(end, 1)
+    open(path, 'w', encoding='utf-8').write(pre + start + '\n' + inner.rstrip() + '\n' + end + post)
+
+def teaser(text, limit=None):
+    """Short homepage teaser: first sentence, then a character cap."""
+    if not text:
+        return ''
+    s = ' '.join(str(text).split())
+    if limit is None:
+        limit = 90 if any("一" <= ch <= "鿿" for ch in s) else 160
+    cut = None
+    for i, ch in enumerate(s):
+        if ch in '。！？' and i >= 24:
+            cut = i + 1
+            break
+        if ch in '.!?' and i >= 40:
+            prev = s[i - 1] if i else ''
+            nxt = s[i + 1] if i + 1 < len(s) else ''
+            if prev.isalpha() and (not nxt or nxt == ' '):
+                cut = i + 1
+                break
+    if cut:
+        s = s[:cut].strip()
+    if len(s) > limit:
+        s = s[:limit].rstrip('，,;；:： ') + '…'
+    return s
+
+def latest_block(x):
+    tz, te = x['title_zh'], x['title_en']
+    sz, se = teaser(x['summary_zh']), teaser(x['summary_en'])
+    return (
+        f'<div style="border-top:1px solid #ffffff22;margin-top:16px;padding-top:14px">'
+        f'<div class="eyebrow">LATEST · {E(x["date"])}</div>'
+        f'<p style="margin:7px 0 5px"><a href="{E(x["href"])}">' + bi('b', tz, te) + '</a></p>'
+        + bi('p', sz, se, 'small mute') + '</div>'
+    )
+
+def qe_weekly_section(items):
+    parts = ['<section id="weekly-qe-rwa">',
+             '<div class="eyebrow">QCF-E · WEEKLY BRIEFS</div>',
+             bi('h2', '量子能生态 RWA 周报', 'Quantum Energy & RWA Weekly Briefs'),
+             bi('p', '公开页面仅提供摘要。点击进入各期页面查看条目标题与来源，并可索取全文 PDF。',
+                'Public pages show summaries only. Open an edition for item titles and sources, and to request the full PDF.', 'mute'),
+             '<div class="qe-list">']
+    for x in items:
+        parts.append(
+            f'<article class="qe-card"><div class="qe-meta"><time datetime="{E(x["date"])}">{E(x["date"])}</time>'
+            f'<span class="qe-tag" data-zh="周报" data-en="Weekly">周报</span></div>'
+            + bi('h2', x['title_zh'], x['title_en'])
+            + bi('p', x['summary_zh'], x['summary_en'], 'mute')
+            + f'<div class="qe-actions"><a class="btn" href="{E(x["href"])}" data-zh="阅读摘要并索取全文 →" data-en="Read the summary and request the full text →">阅读摘要并索取全文 →</a></div></article>'
+        )
+    parts.append('</div>')
+    parts.append('<p><a class="btn ghost" href="briefs.html#qe-rwa" data-zh="查看全部简报分类 →" data-en="View all brief categories →">查看全部简报分类 →</a></p>')
+    parts.append('</section>')
+    return '\n'.join(parts)
+
+UNI_HEAD = '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{title}</title><meta name="description" content="{desc}"><meta name="theme-color" content="#060e1b"><meta name="robots" content="index,follow"><link rel="canonical" href="https://qcf.org.cn/{path}"><link rel="icon" href="brand/qcf-official-logo.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/style.css?v=20261102"><link rel="stylesheet" href="assets/briefs.css?v=20261127"></head><body><main>'
+UNI_TAIL = '<p class="mt-note small mute" id="mt-note" hidden></p></main><script src="assets/app.js?v=20261127"></script></body></html>'
+
+def build_university_page(items):
+    v = CATS['edu']
+    o = [UNI_HEAD.format(title=E('量子文明大学 · QCF'), desc=E(v['dzh']), path='civilization-university.html')]
+    o.append('<section class="story"><div class="reading-width">')
+    o.append('<div class="eyebrow">QCF-U · CIVILIZATION UNIVERSITY</div>')
+    o.append(bi('h1', '量子文明大学', 'Quantum Civilization University'))
+    o.append(bi('p', '以研究院与开放课程的形式起步（愿景）：记录文明、研究文明、传承文明、共建文明。学位与正式高等教育须取得相应许可。',
+               'Starting as an institute and open courses (vision): record, study, pass on and co-build civilization. Degrees require the applicable accreditation.', 'lead'))
+    o.append(bi('p', v['dzh'], v['den'], 'mute'))
+    o.append('</div></section>')
+    o.append('<section class="alt" id="weekly-edu"><div class="reading-width">')
+    o.append('<div class="eyebrow">QCF-U · WEEKLY BRIEFS</div>')
+    o.append(bi('h2', '文明大学国际教育周报', 'Civilization University · International Education Weekly Briefs'))
+    o.append(bi('p', '公开页面仅提供摘要。点击进入各期页面查看条目标题与来源，并可索取全文 PDF。按发布时间倒序排列。',
+               'Public pages show summaries only. Open an edition for item titles and sources, and to request the full PDF. Newest first.', 'mute'))
+    for x in items:
+        o.append(
+            f'<a class="brief-row" href="{x["href"]}"><div><time datetime="{x["date"]}" class="small mute">{x["date"]} · <span data-zh="{x["items"]} 条" data-en="{x["items"]} items">{x["items"]} 条</span></time>'
+            + bi('h3', x['title_zh'], x['title_en'])
+            + bi('p', x['summary_zh'], x['summary_en'], 'clamp')
+            + '</div></a>'
+        )
+    o.append('<p style="margin-top:28px"><a class="btn ghost" href="briefs.html#edu" data-zh="查看全部简报分类 →" data-en="View all brief categories →">查看全部简报分类 →</a></p>')
+    o.append('</div></section>' + UNI_TAIL)
+    dest = os.path.join(ROOT, 'civilization-university.html')
+    open(dest, 'w', encoding='utf-8').write('\n'.join(o))
+    return dest
+
+qe_items = [x for x in index if x['category'] == 'qe-rwa']
+edu_items = [x for x in index if x['category'] == 'edu']
+replace_marked(os.path.join(ROOT, 'quantum-energy-briefs.html'), 'QCF_WEEKLY_BRIEFS:qe-rwa', qe_weekly_section(qe_items))
+replace_marked(os.path.join(ROOT, 'index.html'), 'QCF_PILLAR_LATEST:qe-rwa', latest_block(qe_items[0]) if qe_items else '')
+replace_marked(os.path.join(ROOT, 'index.html'), 'QCF_PILLAR_LATEST:edu', latest_block(edu_items[0]) if edu_items else '')
+build_university_page(edu_items)
+print('updated pillar listings: qe-rwa', len(qe_items), '; edu', len(edu_items))

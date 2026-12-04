@@ -22,7 +22,9 @@ From the repository root:
 
    `python3 tools/briefs/build_briefs.py`
 
-4. Check `briefs.html` and the new brief pages in Chinese and English (`?lang=zh`, `?lang=en`), and spot-check one other language (it should fall back to English plus a machine-translation note).
+   This also refreshes the column listings: Quantum Energy (`quantum-energy-briefs.html`, category `qe-rwa`) and Civilization University (`civilization-university.html`, category `edu`), plus the “LATEST” teasers on the matching homepage pillar cards. Public column entries are dated summary-only cards that link to each brief’s teaser page. Do not remove the `<!-- QCF_WEEKLY_BRIEFS:… -->` or `<!-- QCF_PILLAR_LATEST:… -->` markers; the builder fills the regions between them.
+
+4. Check `briefs.html`, the new brief pages, and the two column pages in Chinese and English (`?lang=zh`, `?lang=en`), and spot-check one other language (it should fall back to English plus a machine-translation note). Confirm the homepage pillar cards show this week’s title.
 
 5. Commit on a feature branch and open a pull request into `main`. Merging to `main` publishes to [https://qcf.org.cn/](https://qcf.org.cn/) (GitHub Pages, repo `j19-plusone/qcf-v2-preview`). Push and merge as the `j19-plusone` GitHub account; the default `gh` account is pull-only on this repo.
 
@@ -46,4 +48,4 @@ Do not put a private API secret in this public repository. A public form ID or a
 - `data/briefs/src/<cat>/*.zh.json` — Chinese source of truth
 - `data/briefs/src/<cat>/*.en.json` — English translation (required for a complete public page)
 - `tools/briefs/import_from_archive.py` — import from the briefs archive
-- `tools/briefs/build_briefs.py` — generates `briefs.html`, `brief-*.html` and `data/briefs/briefs.json`
+- `tools/briefs/build_briefs.py` — generates `briefs.html`, `brief-*.html`, `civilization-university.html` and `data/briefs/briefs.json`; also updates the weekly listing on `quantum-energy-briefs.html` and the homepage pillar teasers
