@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T12:00+01:00",
+ "generated": "2026-12-11T10:41+01:00",
  "categories": {
   "biogene": {
    "zh": "人类生物基因",
@@ -15,6 +15,39 @@
   }
  },
  "briefs": [
+  {
+   "category": "qe-rwa",
+   "date": "2026-12-11",
+   "href": "brief-qe-rwa-20261211.html",
+   "title_zh": "量子能生态 RWA周报 · 2026年12月11日",
+   "title_en": "Quantum Energy & RWA Weekly Brief · 11 December 2026",
+   "summary_zh": "本周量子能源侧的主线从上周的“量子传感与量子安全进入电网现场”转向“量子计算用于电网优化的研究与人才培养”：上周追踪的南方电网“基于量子计算的电力市场出清模拟研究”项目于 12 月 7 日公示中标候选人、12 月 11 日发布中标结果，中标人为南方电网人工智能科技有限公司，投标报价 266 万元；美国田纳西州查塔努加市属电力公司 EPB 获美国国家标准与技术研究院（NIST）420 万美元资助，开展第二届量子计算奖学金项目，研究混合量子-经典方法优化电网、降低线损（12 月 7 日）；德国宇航中心（DLR）与 Kipu Quantum 在 arXiv 发布用新型变分量子算法计算有机电池材料还原性质的预印本（12 月 4 日提交）。聚变侧，中国核聚变初创企业聚合聚变宣布完成数亿元 Pre-A 轮融资（12 月 10 日），美国激光聚变公司 Xcimer Energy 向美国证监会提交的 Form D（12 月 4 日）显示其股权发行已售出约 1.102 亿美元。RWA 与监管侧，上周列为“待发布”的英国 FCA 与英格兰银行《代币化路线图》于 12 月 7 日发布，列出 18 项举措；欧洲议会 ECON 委员会 12 月 7 日通过市场一体化与监管一揽子方案（MISP）立场，将 DLT 试点制度规模上限由 60 亿欧元提高至 3000 亿欧元；美国 SEC 12 月 8 日就经纪交易商财务责任规则适用于代币化证券提出修订建议；瑞士 FINMA 监管的 AMINA 银行 12 月 10 日向合资格客户推出代币化证券平台。Token Terminal 数据显示链上代币化大宗商品市值同比增长 2.6 倍至 84 亿美元，其中电力合约代币 JMWH 约 26 亿美元（12 月 10 日报道）。",
+   "summary_en": "On the quantum-energy side, this week's main thread shifted from last week's \"quantum sensing and quantum security entering grid sites\" to \"research and talent development on using quantum computing for grid optimisation\": the China Southern Power Grid project \"simulation study of electricity-market clearing based on quantum computing\", tracked last week, published its winning-candidate notice on 7 December and its award result on 11 December; the winner is China Southern Power Grid Artificial Intelligence Technology Co., Ltd., with a bid price of RMB 2.66 million. EPB, the municipal electric utility of Chattanooga, Tennessee, received US$4.2 million from the US National Institute of Standards and Technology (NIST) for a second quantum computing fellowship cohort, studying hybrid quantum-classical methods to optimise the grid and reduce line losses (7 December). The German Aerospace Center (DLR) and Kipu Quantum posted on arXiv a preprint on computing reduction properties of organic battery materials with a new variational quantum algorithm (submitted 4 December). On fusion, Chinese fusion start-up Juhe Fusion announced completion of a Pre-A round of several hundred million yuan (10 December), and a Form D filed with the US Securities and Exchange Commission by US laser-fusion company Xcimer Energy (4 December) shows that about US$110.2 million of its equity offering had been sold. On RWA and regulation, the UK FCA and Bank of England Tokenisation Roadmap, listed last week as \"pending publication\", was published on 7 December with 18 actions; the European Parliament's ECON committee adopted its position on the Market Integration and Supervision Package (MISP) on 7 December, raising the size cap of the DLT pilot regime from €6 billion to €300 billion; the US SEC on 8 December proposed amendments on how broker-dealer financial responsibility rules apply to tokenised securities; and AMINA Bank, supervised by Swiss FINMA, launched a tokenised securities platform for eligible clients on 10 December. Token Terminal data show the market capitalisation of on-chain tokenised commodities rose 2.6-fold year on year to US$8.4 billion, of which the electricity-contract token JMWH was about US$2.6 billion (reported 10 December).",
+   "items": 8,
+   "english": true
+  },
+  {
+   "category": "edu",
+   "date": "2026-12-11",
+   "href": "brief-edu-20261211.html",
+   "title_zh": "文明大学国际教育周报 · 2026年12月11日",
+   "title_en": "Civilization University · International Education Weekly Brief · 11 December 2026",
+   "summary_zh": "本周国际教育的主线是国际学生流向的再分配。英国高校国际招生组织 BUILA 12月4日发布年度招生调查：87 所受访高校 2026 年 9 月新入学国际生同比减少 23,877 人（平均降幅约 12%），授课型硕士降 17.3%，并预计 2027 年 1 月入学再降 19.5%；ICEF Monitor 12月10日援引 QS 非洲报告称，非洲学生中中国已与西欧同样受欢迎。与此同时，跨境办学继续向亚洲延伸：西澳大学 12月11日启用其在印度的第二个校区（金奈），课程聚焦数据科学、AI 与商科。AI 与量子人才培养方面，佛罗里达大西洋大学 12月10日推出七个“AI+X”交叉本科专业；伊利诺伊州 12月10日宣布 Google.org 出资 300 万美元的全州量子人才计划（QBIT），伊利诺伊大学芝加哥分校同日成立量子中心 Q-CITI。欧洲层面，ENLIGHT 联盟 12月7日获 Erasmus+ 资助推进“联合欧洲学位标识”下的联合学位项目；中国方面，2026 高等教育国际论坛年会 12月6日在上海闭幕并发布《上海共识》。捐赠方面，休斯敦大学 12月9日获 HPE 1,000 万美元（校史最大企业现金捐赠）用于 AI 教育，普林斯顿大学 12月8日获施密特夫妇以算力形式提供的支持。",
+   "summary_en": "The main thread in international education this week is the redistribution of international student flows. On 4 December, the UK universities' international recruitment organisation BUILA published its annual recruitment survey: across 87 responding universities, new international enrolments in September 2026 fell by 23,877 year on year (an average decline of about 12%), taught postgraduate numbers fell 17.3%, and a further 19.5% decline is expected for January 2027 entry; on 10 December, ICEF Monitor, citing a QS Africa report, said China is now as popular as Western Europe among African students. Meanwhile, transnational education continued to extend into Asia: on 11 December, the University of Western Australia opened its second campus in India (Chennai), with programmes focused on data science, AI and business. On AI and quantum talent development, Florida Atlantic University launched seven \"AI+X\" interdisciplinary undergraduate majors on 10 December; on 10 December, Illinois announced a statewide quantum talent programme (QBIT) funded with US$3 million from Google.org, and the University of Illinois Chicago established its quantum centre Q-CITI the same day. At European level, the ENLIGHT alliance received Erasmus+ funding on 7 December to advance joint degree programmes under the \"Joint European Degree Label\"; in China, the 2026 Annual Conference of the International Forum on Higher Education closed in Shanghai on 6 December and released the \"Shanghai Consensus\". On philanthropy, the University of Houston received US$10 million from HPE on 9 December (the largest corporate cash gift in its history) for AI education, and on 8 December Princeton University received support in the form of computing power from Eric and Wendy Schmidt.",
+   "items": 8,
+   "english": true
+  },
+  {
+   "category": "biogene",
+   "date": "2026-12-11",
+   "href": "brief-biogene-20261211.html",
+   "title_zh": "人类生物基因周报 · 2026年12月11日",
+   "title_en": "Human Bio-Gene Weekly Brief · 11 December 2026",
+   "summary_zh": "本周八条要闻围绕三条主线：“中国基因治疗在加强支持与审评的同时强化伦理监管”“精准碱基编辑与衰老机制的高水平论文”“量子计算与人工智能进入生命科学和基因组数据基础设施”。中国方面，Science报道北京、上海在基因治疗试验死亡事件公开后出台融资支持与强化伦理、质量控制的措施；国家药监局药审中心发布实施细胞与基因治疗药品“先锐计划”；北京大学魏文胜团队在《自然·生物技术》发表错配编程精准碱基编辑策略。美国方面，纽约基因组中心等团队在《自然》揭示衰老相关cGAS–STING激活削弱小胶质细胞清除淀粉样蛋白；23andMe Research Institute获得超过3500万美元慈善资金承诺。欧洲方面，英国团队在《自然·医学》发布约370万个皮肤细胞的单细胞与空间转录组图谱。国际方面，Wellcome Leap启动4000万美元的Quantum for Bio 2.0计划；沙特费萨尔国王专科医院发布含24815人数据的基因组变异数据库。",
+   "summary_en": "This week's eight items follow three main threads: \"China is strengthening ethical oversight of gene therapy while increasing support and streamlining review\", \"high-level papers on precision base editing and ageing mechanisms\", and \"quantum computing and artificial intelligence entering life sciences and genomic data infrastructure\". In China, Science reported that Beijing and Shanghai introduced financing support and measures to strengthen ethics and quality control after deaths in gene-therapy trials became public; the Center for Drug Evaluation of China's National Medical Products Administration issued and implemented the \"Pioneer Plan\" for cell and gene therapy products; and Wensheng Wei's team at Peking University published a mismatch-programmed precision base-editing strategy in Nature Biotechnology. In the United States, a team including the New York Genome Center reported in Nature that age-related cGAS–STING activation weakens microglial clearance of amyloid-beta; 23andMe Research Institute received more than US$35 million in philanthropic funding commitments. In Europe, a UK team published in Nature Medicine a single-cell and spatial transcriptomic atlas of about 3.7 million skin cells. Internationally, Wellcome Leap launched a US$40 million Quantum for Bio 2.0 programme; King Faisal Specialist Hospital in Saudi Arabia released a genomic variant database containing data from 24,815 people.",
+   "items": 8,
+   "english": true
+  },
   {
    "category": "qe-rwa",
    "date": "2026-12-04",
