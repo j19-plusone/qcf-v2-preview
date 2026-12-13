@@ -28,7 +28,8 @@
 .qcf-founder-message blockquote p{margin:0}
 .qcf-founder-message .qcf-founder-signature{margin:0;font-family:Georgia,"Noto Serif SC",serif;font-style:italic;font-size:clamp(1.4rem,3.2vw,2.2rem);color:#e5c784}
 .qcf-founder-message .qcf-founder-role{display:none;margin:.35rem 0 0;color:#d7e1ec;font-size:.95rem}
-html:lang(zh) .qcf-founder-message .qcf-founder-role{display:block}
+html:lang(zh) .qcf-founder-message .qcf-founder-role[lang="zh-CN"],html:lang(en) .qcf-founder-message .qcf-founder-role[lang="en"]{display:block}
+html:lang(en) .qcf-founder-message :is(.qcf-founder-signature,.qcf-founder-role){text-align:right}
 html:lang(zh) .qcf-founder-message .qcf-founder-signature{font-style:normal}
 @media(max-width:700px){.qcf-founder-message{grid-template-columns:1fr}.qcf-founder-message .qcf-founder-portrait{inline-size:min(78%,15rem)}}
 </style>
@@ -107,6 +108,7 @@ html:lang(zh) .qcf-founder-message .qcf-founder-signature{font-style:normal}
     <blockquote><p data-en="Civilisation is humanity’s shared inheritance. Whatever our skin colour, ethnic background or language, let us safeguard it, build it together and pass it on." data-zh="文明是全人类共同的遗产。无论肤色、族裔或语言，让我们一起守护、共建，并把人类文明传给下一代。" data-de="Die Zivilisation ist das gemeinsame Erbe der Menschheit. Unabhängig von Hautfarbe, ethnischer Herkunft oder Sprache wollen wir sie bewahren, gemeinsam weiterentwickeln und an die nächste Generation weitergeben." data-fr="La civilisation est le patrimoine commun de l’humanité. Quelles que soient notre couleur de peau, notre origine ethnique ou notre langue, protégeons-la, construisons-la ensemble et transmettons-la à la prochaine génération." data-it="La civiltà è il patrimonio comune dell’umanità. Qualunque sia il colore della nostra pelle, la nostra origine etnica o la nostra lingua, custodiamola, costruiamola insieme e trasmettiamola alla prossima generazione." data-es="La civilización es el patrimonio común de la humanidad. Sea cual sea nuestro color de piel, origen étnico o idioma, protejámosla, construyámosla juntos y transmitámosla a la próxima generación." data-pt="A civilização é o património comum da humanidade. Seja qual for a nossa cor de pele, origem étnica ou língua, vamos protegê-la, construí-la em conjunto e transmiti-la à próxima geração." data-ar="الحضارة إرث مشترك للبشرية جمعاء. أياً كان لون بشرتنا أو أصلنا العرقي أو لغتنا، فلنصنها، ولنبنها معاً، ولننقلها إلى الجيل القادم.">Civilisation is humanity’s shared inheritance. Whatever our skin colour, ethnic background or language, let us safeguard it, build it together and pass it on.</p></blockquote>
     <p class="qcf-founder-signature" data-en="Jessica Sage" data-zh="李汶燕" data-de="Jessica Sage" data-fr="Jessica Sage" data-it="Jessica Sage" data-es="Jessica Sage" data-pt="Jessica Sage" data-ar="Jessica Sage">Jessica Sage</p>
     <p class="qcf-founder-role" lang="zh-CN">文明架构师</p>
+    <p class="qcf-founder-role" lang="en">Civilization architect</p>
   </div>
 </section>
 </main><script src="assets/app.js?v=20261103-en-first"></script><script>
