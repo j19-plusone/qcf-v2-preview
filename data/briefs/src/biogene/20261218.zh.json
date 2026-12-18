@@ -1,0 +1,71 @@
+{
+ "date_cn": "2026年12月18日",
+ "coverage": "覆盖 2026年12月11日–12月18日 全球进展",
+ "summary": "本周全球人类生物基因与量子生命科学迎来多项里程碑：欧美多中心《自然·医学》公布 CRISPR 疗法 Exa-cel 三期最终结果（98.2%重型β-地贫患者脱离输血依赖）；Google Quantum AI 启动 REPLIQA 首批7个量子生命科学项目并投入1100万美元；Broad 研究所同周在《自然》发表空间单细胞多组学技术 qRIBOmap 揭示大脑衰老“转录–翻译解耦”，并启动开源空间生物学因果基础模型 SCOUT 联盟；中国正序生物完成B轮融资推进体内外碱基编辑，无锡济元生物基因编辑 iPSC 疗法 CG101 获中美双批；欧盟 EP PerMed 启动3800万欧元个体化细胞与基因治疗跨国招标；韩国 Curocell 联合 NGeneBio 验证 NGS 淋巴瘤 MRD 检测。",
+ "items": [
+  {
+   "region": "中国",
+   "title": "正序生物完成B轮融资，加速碱基编辑核心管线临床与体内LNP编辑管线IND申报",
+   "what": "摩熵医药及新浪财经2026年12月15日报道，孵化自上海科技大学的正序生物（科学创始人陈佳，联合创始人杨力、殷昊、杨贝）近日完成B轮融资，博裕资本、联新资本、凯风创投、孚腾资本、礼来亚洲基金、诚通科创、浦东创投集团、国君创投、启明创投等参与，多家老股东加码（金额未披露）。公司基于自主原创的变形式碱基编辑器 tBE（不切断DNA双链），并行推进体外与体内编辑：体外管线 CS-101（β-地中海贫血）已进入关键性临床阶段（2026年4月《自然》发表5例患者全部摆脱输血依赖，首位超28个月），CS-206（镰刀型细胞贫血）首例患者摆脱血管闭塞危象超19个月；体内 LNP 递送管线 CS-121（靶向 APOC3 治疗高甘油三酯血症与家族性乳糜微粒血症）处于 IND-enabling 阶段，目标推进美国 FDA 与中国 NMPA 双报。",
+   "why": "碱基编辑正从罕见病体外治疗向心血管代谢等常见病体内 LNP 递送延伸。本轮汇聚产业基金与头部创投，体现资本对中国原创无双链断裂基因编辑平台及规模化体内递送路径的持续认可。",
+   "src": "摩熵医药 / 药圈时汇（2026-12-15）",
+   "url": "https://www.pharnexcloud.com/zixun/shiye/yytrz_407108"
+  },
+  {
+   "region": "中国",
+   "title": "无锡济元生物基因编辑 iPSC 免疫细胞疗法 CG101 获国家药监局国际多中心临床批准，实现中美双批",
+   "what": "美通社2026年12月11日发布，无锡济元生物科技有限公司自主研发的通用现货型人诱导多能干细胞（iPSC）来源自然杀伤细胞制剂 CG101 细胞注射液，正式获得中国国家药品监督管理局（NMPA）国际多中心Ⅰ期临床试验批准，拟用于治疗复发或难治性急性髓系白血病（AML）。继2026年8月获得美国 FDA IND 许可后，CG101 成为国内首个获中美双批的基因编辑 iPSC 来源免疫细胞疗法。该产品通过强化 CXCR4/CXCL12 趋化轴设计，旨在提升细胞向骨髓白血病干细胞龛的定向迁移能力。",
+   "why": "通用现货型 iPSC-NK 细胞疗法有望克服自体细胞治疗周期长、成本高的痛点。Ⅰ期即同步布局中美双批国际多中心临床，契合国家药监局近期优化细胞与基因治疗审评审批的导向。",
+   "src": "美通社 PR Newswire（2026-12-11）；摩熵医药（2026-12-11）",
+   "url": "https://www.prnasia.com/story/560235-1.shtml"
+  },
+  {
+   "region": "美国",
+   "title": "Google Quantum AI 启动 REPLIQA 首批7个量子生命科学项目，Google.org 投入1100万美元",
+   "what": "The Quantum Insider 2026年12月17日报道，Google Quantum AI 创始人 Hartmut Neven 公布“生命科学与量子 AI 交叉研究计划（REPLIQA）”首批入选的7个研究项目，覆盖哈佛大学、MIT、亚利桑那大学、加州大学圣地亚哥分校（UCSD）和加州大学圣巴巴拉分校（UCSB）五所美国高校。Google.org 为该项目承诺提供1000万美元非限定性研究资金，并额外投入100万美元设立青年学者奖学金。入选方向包括：MIT Soonwon Choi 与哈佛 Mikhail Lukin 探索用量子计算机直接处理量子传感器采集的生物成像数据；哈佛与 MIT 团队利用微型核磁共振解析细胞膜结构与 T 细胞免疫激活蛋白；以及抗生素耐药性、组织再生和生命体内的量子效应研究。",
+   "why": "这是大型科技企业首次以千万美元级专项资金系统性布局“量子计算+量子传感+AI+生命科学”交叉前沿，推动量子技术从纯物理算力走向亚细胞成像与免疫分子机制解析。",
+   "src": "The Quantum Insider（2026-12-17）",
+   "url": "https://thequantuminsider.com/2026/12/17/google-selects-seven-research-projects-to-explore-quantum-technologys-role-in-biology-and-medicine/"
+  },
+  {
+   "region": "美国",
+   "title": "Broad 研究所《自然》发布空间单细胞多组学技术 qRIBOmap，揭示大脑衰老的“转录–翻译解耦”",
+   "what": "《自然》2026年12月16日发表（Open Access，DOI: 10.1038/s41586-026-11434-2），MIT 与哈佛 Broad 研究所 Xiao Wang 团队（共同第一作者 Jiakun Tian、Jianting Guo、Anish R. Roy）开发出空间单细胞多组学平台 qRIBOmap。通过竞争性探针杂交与对完整 80S 核糖体的选择性识别，该技术首次在同一单细胞内以 142×142×346 nm³ 分子级体素分辨率同步定量检测 mRNA（转录组）与正在翻译的 mRNA（翻译组）。团队在年轻与老年小鼠脑组织中共解析2043个基因，发现大脑衰老存在广泛的细胞类型特异性“转录–翻译解耦”：老年神经元中突触相关蛋白翻译下降，而多类细胞免疫反应基因翻译上升，其中 Sox4、Skap2、Adarb2、Ilf3 等基因 mRNA 水平未明显变化但蛋白翻译与含量均随衰老降低。团队正将其拓展至帕金森病模型与人类脑组织。",
+   "why": "长期以来单细胞测序多局限于 mRNA 层面，难以解释衰老神经元功能衰退与转录变化不匹配之谜。qRIBOmap 打通空间转录组与翻译组同步定量，为神经退行性疾病和抗衰老靶点发现提供了全新维度。",
+   "src": "Nature（2026-12-16，DOI: 10.1038/s41586-026-11434-2）；Medical Xpress",
+   "url": "https://www.nature.com/articles/s41586-026-11434-2"
+  },
+  {
+   "region": "美国",
+   "title": "Broad 研究所发起国际联盟，开发多十亿参数空间生物学因果基础模型 SCOUT 构建“虚拟组织”",
+   "what": "Broad 研究所2026年12月16日宣布，其 Eric and Wendy Schmidt Center（由主任 Caroline Uhler 领衔，联合 MIT Yoon Kim、Adit Radhakrishnan 及 Open Athena）发起国际联盟，开发面向空间生物学的开源多十亿参数因果基础模型 SCOUT（Spatial Causal OMICS Unified Transformer）。该模型将整合空间组学、分子测量与基因/药物扰动数据，基于数百万张公开与合作医院的组织病理图像及单细胞分子数据进行训练，并依托中心此前推出的 TissueFormer 架构，模拟完整组织中跨细胞长程相互作用与因果机制，帮助临床与研发人员预测致病细胞程序及患者对特定疗法的反应。",
+   "why": "AI 生命科学正从“虚拟细胞”迈向包含空间微环境与因果推理的“虚拟组织”阶段；SCOUT 坚持开源路线并与全球医疗系统共建多人群数据验证，有望成为下一代精准医学与药物筛选基础设施。",
+   "src": "Broad Institute（2026-12-16）",
+   "url": "https://www.broadinstitute.org/news/new-consortium-builds-next-generation-ai-models-virtual-tissues"
+  },
+  {
+   "region": "欧洲",
+   "title": "欧盟“地平线欧洲”EP PerMed 开启3800万欧元跨国招标，资助个体化细胞与基因治疗",
+   "what": "意大利国家研究委员会（CNR）旗下 Almanacco della Scienza 2026年12月17日报道，欧洲个体化医疗伙伴关系（EP PerMed）在“地平线欧洲（Horizon Europe）”框架下正式开放2027联合跨国招标“Cell and Gene Therapy for Personalised Medicine（CGT4PM2027）”，总资助预算约3800万欧元。资助范围涵盖体细胞疗法、基因疗法、基因修饰细胞以及 mRNA 或其他核酸疗法的跨国研发与验证，同时支持配套诊断、新型制造或给药工艺及临床前研究。高校、科研院所、临床医疗机构、企业（含中小企业）、基金会及非政府组织均可联合申报，预申请截止日期为2027年1月20日。",
+   "why": "欧洲正通过跨国公共资金协同，强化个体化细胞与基因治疗从底层技术到制造、给药和临床前验证的全链条能力，并明确向基金会与中小企业开放联合申报资格。",
+   "src": "Almanacco della Scienza / CNR（2026-12-17）",
+   "url": "https://almanacco.cnr.it/en/article/17030/ep-permed-s-horizon-europe-call-opens"
+  },
+  {
+   "region": "国际其他",
+   "title": "《自然·医学》发表 CRISPR 疗法 Exa-cel 欧美多中心三期最终结果：98.2%重型β-地贫患者脱离输血依赖",
+   "what": "《自然·医学》2026年12月15日发表（Open Access，DOI: 10.1038/s41591-026-04801-z），由意大利罗马 Bambino Gesù 儿童医院 Franco Locatelli 与美国 Haydar Frangoul 等领衔的欧美跨国多中心 III 期试验 CLIMB THAL-111（及13年长期随访研究 CLIMB-131）公布最终结果：56名输血依赖型β-地中海贫血患者接受一次性非病毒 CRISPR-Cas9 体外编辑自体造血干细胞疗法 exa-cel（编辑 BCL11A 红系特异性增强子以激活胎儿血红蛋白 HbF），平均随访4.9年（范围2.5–7.4年）。55人（98.2%，95% CI 90.4–100.0）达成主要终点——连续≥12个月无需输血且加权平均血红蛋白≥9 g/dL，等位基因编辑率长期稳定；45人（80.4%）停用祛铁治疗≥6个月且无铁再蓄积；89.3%出现≥3级不良事件，安全性与白消安清髓预处理及自体造血干细胞移植一致。",
+   "why": "近5年平均随访的 III 期最终数据证实，人类首款获批 CRISPR 基因编辑疗法具备持久且高比例的功能性治愈效果，同时清髓预处理毒副反应也凸显了下一代非清髓/体内编辑技术的迭代空间。",
+   "src": "Nature Medicine（2026-12-15，DOI: 10.1038/s41591-026-04801-z）",
+   "url": "https://www.nature.com/articles/s41591-026-04801-z"
+  },
+  {
+   "region": "国际其他",
+   "title": "韩国 Curocell 携手 NGeneBio 验证基于 NGS 的淋巴瘤微小残留病（MRD）基因检测，赋能 CAR-T 临床",
+   "what": "Korea Biomedical Review 2026年12月18日报道，韩国精准医疗检测企业 NGeneBio 与韩国本土 CAR-T 领军企业 Curocell 签署研究服务协议，基于 Curocell 的患者样本与数据，按照相当于韩国食品医药品安全处（MFDS）体外诊断器械（IVD）审批的标准，验证一款基于二代测序（NGS）的淋巴瘤微小残留病（MRD）检测方法。该检测可在基因层面定量追踪治疗后残留的极微量癌细胞信号，用于评估细胞治疗与新药临床试验疗效。Curocell 此前已研发出韩国首款本土 CAR-T 疗法 Rimqarto。",
+   "why": "高灵敏度 NGS-MRD 正在成为血液肿瘤基因与细胞治疗临床试验的关键伴随诊断与疗效终点工具，亚太药企与测序诊断企业正加速按监管 IVD 标准打通临床闭环。",
+   "src": "Korea Biomedical Review（2026-12-18）",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34250"
+  }
+ ]
+}

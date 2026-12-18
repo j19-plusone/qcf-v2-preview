@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:41+01:00",
+ "generated": "2026-12-18T10:41+01:00",
  "categories": {
   "biogene": {
    "zh": "人类生物基因",
@@ -15,6 +15,39 @@
   }
  },
  "briefs": [
+  {
+   "category": "qe-rwa",
+   "date": "2026-12-18",
+   "href": "brief-qe-rwa-20261218.html",
+   "title_zh": "量子能生态 RWA周报 · 2026年12月18日",
+   "title_en": "Quantum Energy & RWA Weekly Brief · 18 December 2026",
+   "summary_zh": "本周量子能源侧的主线是“能源行业把量子技术组织化、竞赛化”：12 月 11 日，2026 中央企业“能源+量子”产业融合创新会议在合肥召开，能源行业量子标准联盟、能源行业量子生态联盟成立，并发布能源行业量子十大创新场景；美国田纳西州查塔努加量子协作体（CQC）与 The Company Lab 于 12 月 17 日联合 TVA 启动 Quantum Power Prize，设电网安全、电网优化、电网预测三个赛道，奖金池共 10 万美元（现金与量子算力额度）；伊利诺伊量子与微电子园（IQMP）12 月 14 日介绍 UIUC、IBM 与 EPRI 合作的电网优化“大挑战”项目。研究侧，金刚石 NV 色心全光学磁测用于实验室变压器 50 Hz 磁场测量的预印本于 12 月 11 日提交 arXiv，伊尔梅瑙工业大学团队 12 月 14 日提交用变分量子算法模拟碱性电解槽三层膜氢氧根离子扩散的预印本。安全侧，纽约州公共服务委员会 12 月 11 日下令主要电力、燃气和蒸汽公用事业制定后量子密码（PQC）采用计划，目标最迟 2027 年 3 月 15 日为最关键系统采用 PQC。聚变侧，能量奇点“洪荒 70”12 月 11 日实现连续 19835 秒稳态长脉冲等离子体运行；美国 SHINE 12 月 15 日宣布完成超过 3 亿美元融资；星能玄光 12 月 16 日宣布完成数亿元 A3 轮融资。代币化与监管侧，意大利 CDP 的 1 亿欧元数字绿色债券（12 月 9 日发行）于 12 月 11 日前后被报道，为意大利首笔经欧洲央行体系 Pontes 以央行货币结算的数字债券；香港证监会 12 月 17 日公布，获认可代币化产品数量翻倍至 18 只，其代币化类别资产管理规模增长 24% 至 103 亿港元；英国央行 12 月 15 日发布英镑系统性稳定币最终政策声明。",
+   "summary_en": "The main theme on the quantum energy side this week was the energy sector organising and turning quantum technology into competitions: on 11 December the 2026 Central State-Owned Enterprises \"Energy + Quantum\" Industry Integration and Innovation Conference was held in Hefei, where the Energy Industry Quantum Standards Alliance and the Energy Industry Quantum Ecosystem Alliance were established and the top ten quantum innovation scenarios for the energy industry were released; on 17 December the Chattanooga Quantum Collaborative (CQC) and The Company Lab in Tennessee, United States, together with TVA, launched the Quantum Power Prize, with three tracks—grid security, grid optimisation and grid forecasting—and a total prize pool of US$100,000 (cash and quantum computing credits); on 14 December the Illinois Quantum and Microelectronics Park (IQMP) introduced a grid optimisation \"grand challenge\" project involving UIUC, IBM and EPRI. On the research side, a preprint on all-optical magnetometry with diamond NV centres for measuring 50 Hz magnetic fields in a laboratory transformer was submitted to arXiv on 11 December, and a team at Technische Universität Ilmenau submitted a preprint on 14 December on simulating hydroxide ion diffusion in the three-layer membrane of an alkaline electrolyser with variational quantum algorithms. On security, the New York State Public Service Commission on 11 December ordered major electric, gas and steam utilities to develop post-quantum cryptography (PQC) adoption plans, with the goal of adopting PQC for their most critical systems no later than 15 March 2027. On fusion, Energy Singularity's \"HH70\" achieved 19,835 seconds of continuous steady-state long-pulse plasma operation on 11 December; SHINE in the United States announced on 15 December that it had raised more than US$300 million; and Xingneng Xuanguang (星能玄光) announced on 16 December that it had completed a Series A3 round of several hundred million yuan. On tokenisation and regulation, Italy's CDP €100 million digital green bond (issued on 9 December) was reported around 11 December, as Italy's first digital bond settled in central bank money via the Eurosystem's Pontes; Hong Kong's Securities and Futures Commission announced on 17 December that the number of authorised tokenised products had doubled to 18 and that assets under management in their tokenised classes had grown 24% to HK$10.3 billion; and the Bank of England published its final policy statement on sterling systemic stablecoins on 15 December.",
+   "items": 7,
+   "english": true
+  },
+  {
+   "category": "edu",
+   "date": "2026-12-18",
+   "href": "brief-edu-20261218.html",
+   "title_zh": "文明大学国际教育周报 · 2026年12月18日",
+   "title_en": "Civilization University · International Education Weekly Brief · 18 December 2026",
+   "summary_zh": "本周全球高等教育呈现“欧洲开放回流、美国制度收紧、亚太与中东加速互联、AI 评估范式重构与巨额高校捐赠并进”的五大主线。瑞士国民院以 122:71 批准 1.926 亿瑞郎预算，正式锁定 2027 年重返欧盟 Erasmus+ 计划，并与英国同年度回归，大幅抬升欧洲学术流动吸引力；与之相对，美国教育部新认证规则（波及海外逾千所美式认证院校）与国务院签证审查收紧预警同步发酵。制度标准端，OECD 发布《AI 时代的学生评估》政策报告，提出“受控核验+非受控多模态评估”新框架；菲律宾成为东盟首个加入 UNESCO《东京公约》的国家，推动亚太跨境学历互认。合作与资本端，Ken Griffin 向卡内基梅隆大学捐赠 30 亿美元（含 20 亿美元建迈阿密新校区）登顶 2026 慈善榜，阿联酋扎耶德大学密集访华拓展 AI 科研合作，香港中文大学商学院联手日韩泰三校推出 2+2 双学位，NYU 推出“AI 与学习”硕士。",
+   "summary_en": "This week global higher education showed five main threads: Europe reopening, tighter US rules, accelerating connections across Asia-Pacific and the Middle East, a reshaping of AI assessment paradigms, and large university donations. Switzerland's National Council approved a CHF 192.6 million budget by 122 votes to 71, formally securing the country's return to the EU's Erasmus+ programme in 2027, in the same year as the United Kingdom's return, significantly raising the appeal of academic mobility in Europe; by contrast, the US Department of Education's new accreditation rules (affecting more than a thousand US-accredited institutions overseas) and warnings of longer visa vetting by the State Department developed at the same time. On standards, the OECD published a policy report, \"Assessing students in an age of AI\", proposing a new framework of \"controlled verification + uncontrolled multimodal assessment\"; the Philippines became the first ASEAN country to join the UNESCO Tokyo Convention, promoting cross-border recognition of qualifications in Asia-Pacific. On cooperation and capital, Ken Griffin's US$3 billion gift to Carnegie Mellon University (including US$2 billion for a new Miami campus) topped the 2026 philanthropy list, Zayed University in the UAE visited China intensively to expand AI research cooperation, the CUHK Business School partnered with three universities in Japan, Korea and Thailand to launch 2+2 dual degrees, and NYU launched an \"AI for Learning\" master's programme.",
+   "items": 7,
+   "english": true
+  },
+  {
+   "category": "biogene",
+   "date": "2026-12-18",
+   "href": "brief-biogene-20261218.html",
+   "title_zh": "人类生物基因周报 · 2026年12月18日",
+   "title_en": "Human Bio-Gene Weekly Brief · 18 December 2026",
+   "summary_zh": "本周全球人类生物基因与量子生命科学迎来多项里程碑：欧美多中心《自然·医学》公布 CRISPR 疗法 Exa-cel 三期最终结果（98.2%重型β-地贫患者脱离输血依赖）；Google Quantum AI 启动 REPLIQA 首批7个量子生命科学项目并投入1100万美元；Broad 研究所同周在《自然》发表空间单细胞多组学技术 qRIBOmap 揭示大脑衰老“转录–翻译解耦”，并启动开源空间生物学因果基础模型 SCOUT 联盟；中国正序生物完成B轮融资推进体内外碱基编辑，无锡济元生物基因编辑 iPSC 疗法 CG101 获中美双批；欧盟 EP PerMed 启动3800万欧元个体化细胞与基因治疗跨国招标；韩国 Curocell 联合 NGeneBio 验证 NGS 淋巴瘤 MRD 检测。",
+   "summary_en": "This week brought several milestones in human bio-gene science and quantum life sciences worldwide: a multicentre European and US study in Nature Medicine reported the final Phase III results for the CRISPR therapy exa-cel (98.2% of patients with severe beta-thalassaemia became transfusion-independent); Google Quantum AI launched the first seven quantum life-science projects under REPLIQA with US$11 million from Google.org; in the same week the Broad Institute published the spatial single-cell multi-omics technology qRIBOmap in Nature, revealing a \"transcription–translation decoupling\" in brain ageing, and launched the SCOUT consortium for an open-source causal foundation model for spatial biology; in China, CorrectSequence Therapeutics (正序生物) completed a Series B round to advance in vivo and ex vivo base editing, and Wuxi Jiyuan Biotechnology's gene-edited iPSC therapy CG101 received approvals in both China and the United States; the EU's EP PerMed opened a €38 million transnational call for personalised cell and gene therapies; and South Korea's Curocell and NGeneBio began validating an NGS-based lymphoma MRD assay.",
+   "items": 8,
+   "english": true
+  },
   {
    "category": "qe-rwa",
    "date": "2026-12-11",
