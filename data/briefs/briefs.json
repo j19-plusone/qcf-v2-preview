@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:41+01:00",
+ "generated": "2026-12-25T10:42+01:00",
  "categories": {
   "biogene": {
    "zh": "人类生物基因",
@@ -15,6 +15,39 @@
   }
  },
  "briefs": [
+  {
+   "category": "qe-rwa",
+   "date": "2026-12-25",
+   "href": "brief-qe-rwa-20261225.html",
+   "title_zh": "量子能生态 RWA周报 · 2026年12月25日",
+   "title_en": "Quantum Energy & RWA Weekly Brief · 25 December 2026",
+   "summary_zh": "本周量子能源与 RWA 领域呈现两条清晰主线：一是量子能源基础研究出现“可重复突破与现实边界并存”——《Nature》同期背靠背发表三篇独立研究（12 月 16 日，因上周简报未收录予以补录），在约 187–272 GPa 超高压下观测到三元氢化物 La–Sc–H 接近 0°C（起始 Tc 超 270 K）的超导证据；查尔姆斯理工大学（12 月 21 日预印本）利用 IBM Nighthawk 芯片残余 ZZ 串扰实现量子电池反馈提功；代尔夫特理工大学（12 月 21 日《Scientific Reports》）验证量子启发优化软件可处理 1,354 节点电网模型但尚无速度优势。二是资产代币化与绿色金融迈向“商业合约上链与制度落地”——阿根廷电力合约代币 JMWH 推动代币化商品市场逼近 81 亿美元（占约三分之一），但高度集中于机构白名单；亚洲方面新加坡金管局与香港金管局持续推进主权票据与原子 DvP 结算基建；深圳能源发行市场首单气候主题类 REITs（17.71 亿元，票面利率 1.93%）；印度主权绿色债券存量突破 100 亿美元（107 亿美元）；美国参议院确认多名 SEC/CFTC 新委员，SEC 发布代币化证券过户代理不采取行动函（12 月 18 日）。",
+   "summary_en": "This week, quantum energy and RWA showed two clear main lines. First, basic research in quantum energy showed \"reproducible breakthroughs alongside practical boundaries\": Nature published three independent studies back to back in the same issue (16 December, added because last week's brief did not include them), observing evidence of superconductivity in the ternary hydride La–Sc–H near 0°C (onset Tc above 270 K) at ultra-high pressures of about 187–272 GPa; Chalmers University of Technology (preprint of 21 December) used residual ZZ crosstalk on an IBM Nighthawk chip to achieve feedback-based work extraction from a quantum battery; and Delft University of Technology (Scientific Reports, 21 December) verified that quantum-inspired optimisation software can handle a 1,354-node grid model but has no speed advantage yet. Second, asset tokenisation and green finance moved towards \"commercial contracts on-chain and institutional implementation\": the Argentine electricity-contract token JMWH pushed the tokenised-commodities market close to US$8.1 billion (about one third), but holdings are highly concentrated in an institutional whitelist; in Asia, the Monetary Authority of Singapore and the Hong Kong Monetary Authority continued to advance sovereign-bill and atomic DvP settlement infrastructure; Shenzhen Energy issued the market's first climate-themed quasi-REIT (1.771 billion yuan, coupon 1.93%); India's outstanding sovereign green bonds passed US$10 billion (US$10.7 billion); and the US Senate confirmed several new SEC/CFTC commissioners, while the SEC issued a no-action letter on transfer agents for tokenised securities (18 December).",
+   "items": 8,
+   "english": true
+  },
+  {
+   "category": "edu",
+   "date": "2026-12-25",
+   "href": "brief-edu-20261225.html",
+   "title_zh": "文明大学国际教育周报 · 2026年12月25日",
+   "title_en": "Civilization University · International Education Weekly Brief · 25 December 2026",
+   "summary_zh": "本周全球高等教育与国际科研合作呈现出“跨国多极重组与 AI 治理落地并行”的鲜明格局：在欧盟与印度层面，印度正式签署加入“地平线欧洲”（Horizon Europe）第二支柱的协议，并将与英国高校掀起的新一轮古尔冈分校落地潮形成共振，南亚正加速融入欧美科研与跨国办学核心网络；在 AI 教育维度，马德里 DEC 2026 全球峰会推动学位认证从“验证答案”转向“验证论证过程与智能体治理”，中国则在两日内迎来 5 所“双一流”高校集中成立新学院并发布《人工智能时代素养教育三亚宣言》；在学术流动方面，美国第 10043 号总统令未公开扩容引发中国学者签证滞留，澳大利亚净海外移民与学生入境连续回落，欧美澳传统目的地持续收紧的同时，以色列、中东与中亚等区域枢纽正承接新的跨国科研中心与分校布局。",
+   "summary_en": "This week, global higher education and international research cooperation showed a clear pattern of \"multipolar transnational reorganisation proceeding in parallel with AI governance being put into practice\". At the EU and India level, India formally signed an agreement to join Pillar II of Horizon Europe, which will resonate with a new wave of British universities establishing campuses in Gurugram, as South Asia accelerates its integration into the core networks of European and American research and transnational education. On the AI-in-education dimension, the DEC 2026 Global Summit in Madrid pushed degree accreditation from \"verifying answers\" towards \"verifying the reasoning process and agent governance\", while in China five \"Double First-Class\" universities established new schools within two days and the Sanya Declaration on Literacy Education in the Age of Artificial Intelligence was released. On academic mobility, an undisclosed expansion of US Presidential Proclamation 10043 has left Chinese scholars stranded on visas, and Australia's net overseas migration and student arrivals continued to fall. While traditional destinations in Europe, the United States and Australia continue to tighten, regional hubs such as Israel, the Middle East and Central Asia are taking on new transnational research centres and branch-campus plans.",
+   "items": 8,
+   "english": true
+  },
+  {
+   "category": "biogene",
+   "date": "2026-12-25",
+   "href": "brief-biogene-20261225.html",
+   "title_zh": "人类生物基因周报 · 2026年12月25日",
+   "title_en": "Human Bio-Gene Weekly Brief · 25 December 2026",
+   "summary_zh": "本周全球人类生物基因与量子生命科学领域呈现“监管与临床提速、量子算力落地、跨组学衰老量化深化”三大特征：美国 FDA 加速批准吉利德重磅多发性骨髓瘤 CAR-T 疗法 Zenddmya，并放行 NeuroGT 罕见病 AAV9 基因疗法 IND；中国健达九州 GA008 实现中美双报双批，瑞风生物拿下广东省首张细胞治疗产品生产许可证（As）；欧洲不仅完成 52 比特混合量子-经典百万原子级药物靶点模拟演示，英国亦启动基因治疗药品（GTMP）监管定义现代化立法；学术端，《自然·衰老》发表北大与帝国理工跨组学衰老时钟遗传架构研究，澳法联合团队提出仅 106 参数的量子上位性蛋白突变预测模型。",
+   "summary_en": "This week, global human bio-gene and quantum life sciences showed three features: \"faster regulation and clinical progress, quantum computing power put to work, and deeper cross-omics quantification of ageing\". The US FDA granted accelerated approval to Gilead's major multiple-myeloma CAR-T therapy Zenddmya, and cleared an IND for NeuroGT's rare-disease AAV9 gene therapy. In China, Jianda Jiuzhou's GA008 achieved dual filing and dual approval in China and the United States, and Ruifeng Biotech obtained Guangdong's first manufacturing licence for cell-therapy products (As). In Europe, a 52-qubit hybrid quantum-classical demonstration of a million-atom-scale drug-target simulation was completed, and the United Kingdom also began legislation to modernise the regulatory definition of gene-therapy medicinal products (GTMPs). On the academic side, npj Aging published a Peking University and Imperial College study of the genetic architecture of cross-omics ageing clocks, and a joint Australian-French team proposed a quantum epistasis model for predicting protein mutations that uses only 106 parameters.",
+   "items": 8,
+   "english": true
+  },
   {
    "category": "qe-rwa",
    "date": "2026-12-18",

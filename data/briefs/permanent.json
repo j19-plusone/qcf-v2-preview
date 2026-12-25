@@ -1,5 +1,45 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "Quantum Epistasis Model: Learning Higher-Order Protein Fitness Dependencies from Pairwise Quantum Interactions",
+  "venue": "",
+  "venue_en": "",
+  "url": "https://arxiv.org/abs/2612.34612",
+  "file": "20261221_arXiv_Quantum_Epistasis_Model_Protein_Fitness_Record.md"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Residual $ZZ$ coupling as a thermodynamic resource for daemonic work extraction from a quantum battery",
+  "venue": "瑞典查尔姆斯理工大学（Chalmers University of Technology）",
+  "venue_en": "瑞典查尔姆斯理工大学 (Chalmers University of Technology)",
+  "url": "https://arxiv.org/abs/2612.34673",
+  "file": "20261221_arXiv_2612_34673_Quantum_Battery_ZZ_Coupling_Record.md"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "A problem size assessment for power flow and optimal power flow using quantum and digital annealers",
+  "venue": "Scientific Reports*（Nature Portfolio 同行评审开放获取期刊）",
+  "venue_en": "Scientific Reports* (Nature Portfolio peer-reviewedopen access期刊)",
+  "url": "https://doi.org/10.1038/s41598-026-84462-7",
+  "file": "20261221_SciRep_TUDelft_PowerFlow_Quantum_Digital_Annealers_Record.md"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "Cross-omic genetic architecture of epigenetic, proteomic, and metabolomic aging clocks",
+  "venue": "*npj Aging* (Springer Nature)",
+  "venue_en": "*npj Aging* (Springer Nature)",
+  "url": "https://doi.org/10.1038/s41514-026-00625-w",
+  "file": "20261220_npjAging_PKU_ICL_CrossOmic_Aging_Clocks_Record.md"
+ },
+ {
+  "date": "2026-12-16",
+  "title": "永久归档记录：Nature 三篇背靠背三元氢化物 La–Sc–H 接近 0°C 超导证据（2026-12-16）",
+  "venue": "Nature*（同行评审顶级期刊）",
+  "venue_en": "Nature* (peer-reviewed顶级期刊)",
+  "url": "https://doi.org/10.1038/s41586-026-11438-y",
+  "file": "20261216_Nature_LaScH_Superconductivity_270K_ThreePapers_Record.md"
+ },
+ {
   "date": "2026-12-16",
   "title": "永久学术文献归档记录 — Nature (2026-12-16)",
   "venue": "Nature*（Open Access）",
@@ -362,5 +402,13 @@
   "venue_en": "Nature Genetics (Letter, open access)",
   "url": "https://www.nature.com/articles/s41588-026-02794-6",
   "file": "20261021_NatGenet_Liver_Triglyceride_GWAS_60_Loci_Record.md"
+ },
+ {
+  "date": "2026-10-16",
+  "title": "Multiscale Quantum-Classical Simulation of Protein Autoproteolysis in a Million-Atom Membrane Environment",
+  "venue": "",
+  "venue_en": "",
+  "url": "https://arxiv.org/abs/2610.23108",
+  "file": "20261016_arXiv_ADGRG1_52Qubit_Quantum_Classical_Simulation_Record.md"
  }
 ]
