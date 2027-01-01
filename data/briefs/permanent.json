@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "A multi-tissue genomic resource for amyotrophic lateral sclerosis",
+  "venue": "*Cell*",
+  "venue_en": "*Cell*",
+  "url": "https://doi.org/10.1016/j.cell.2026.11.039",
+  "file": "20261230_Cell_NYGC_ALS_MultiTissue_Genomic_Resource_Record.md"
+ },
+ {
+  "date": "2026-12-30",
+  "title": "An atlas of expressed transcripts in the prenatal and postnatal human cortex",
+  "venue": "*Cell Genomics*",
+  "venue_en": "*Cell Genomics*",
+  "url": "https://doi.org/10.1016/j.xgen.2026.101462",
+  "file": "20261230_CellGenomics_Exeter_Human_Cortex_Transcript_Atlas_Record.md"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "A multi-tissue map reveals shared and context-dependent associations with human protein abundance",
+  "venue": "*Cell*",
+  "venue_en": "*Cell*",
+  "url": "https://doi.org/10.1016/j.cell.2026.12.001",
+  "file": "20261228_Cell_Stanford_GTEx_MultiTissue_Protein_Abundance_Record.md"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Multimodal ageing signatures identify prediagnostic brain ageing and proteomic biomarkers in multiple sclerosis",
+  "venue": "*Brain*",
+  "venue_en": "*Brain*",
+  "url": "https://doi.org/10.1093/brain/awag462",
+  "file": "20261226_Brain_McGill_MS_Prediagnostic_Brain_Aging_Record.md"
+ },
+ {
   "date": "2026-12-21",
   "title": "Quantum Epistasis Model: Learning Higher-Order Protein Fitness Dependencies from Pairwise Quantum Interactions",
   "venue": "",

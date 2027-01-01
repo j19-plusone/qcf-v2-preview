@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:42+01:00",
+ "generated": "2027-01-01T10:43+01:00",
  "categories": {
   "biogene": {
    "zh": "人类生物基因",
@@ -15,6 +15,39 @@
   }
  },
  "briefs": [
+  {
+   "category": "qe-rwa",
+   "date": "2027-01-01",
+   "href": "brief-qe-rwa-20270101.html",
+   "title_zh": "量子能生态 RWA周报 · 2027年1月1日",
+   "title_en": "Quantum Energy & RWA Weekly Brief · 1 January 2027",
+   "summary_zh": "本周（跨年假期周）量子能源与 RWA 领域的主线是“基础设施先行”：一是量子技术加速进入能源基础设施——中国科学院等离子体物理研究所超导直线等离子体装置“赤霄”实现每平方米每秒 10的25次方 粒子流、较 2025 年验收时提升一个量级（12 月 29 日）；国家管网集团牵头的战略基础设施场景入选国家发改委首批标志性重大应用场景，光量子雷达将甲烷泄漏探测距离由约 200 米提升到 2公里（12 月 24 日）；英国能源部就智能电表抗量子攻击升级征求行业意见，英国国家网络安全中心要求 2035年 前完成抗量子迁移（12 月 29 日报道）。二是资产代币化与绿色金融的制度与规模同步推进——CCN 统计代币化 RWA 总规模达 427亿美元、年增 87%，以太坊份额由 56.4% 降至 33.4%；XRP Ledger 上 RWA 达 30.4 亿美元，其中阿根廷电力代币 JMWH 占近 80%；美国 SEC 券商新规提案拟对合格稳定币适用 2% 资本扣减；中国能建发行 9.99亿 元新能源机构间 REITs；瑞士 FINMA 修订后的反洗钱条例自 2027 年 1月1日 起施行。",
+   "summary_en": "This week (the year-end holiday week), the main theme in quantum energy and RWA was \"infrastructure first\". First, quantum technology is moving faster into energy infrastructure: the superconducting linear plasma device \"Chixiao\" of the Institute of Plasma Physics, Chinese Academy of Sciences, achieved a particle flux of 10^25 per square metre per second, an order of magnitude higher than at acceptance in 2025 (29 December); a strategic infrastructure scenario led by PipeChina was selected among the National Development and Reform Commission's first batch of landmark major application scenarios, and an optical quantum radar raised the methane-leak detection distance from about 200 metres to 2 kilometres (24 December); the UK energy department sought industry views on upgrading smart meters against quantum attacks, and the UK National Cyber Security Centre requires the post-quantum migration to be completed before 2035 (reported on 29 December). Second, the institutions and scale of asset tokenisation and green finance advanced together: CCN counted the total tokenised RWA market at US$42.7 billion, up 87% year on year, while Ethereum's share fell from 56.4% to 33.4%; RWA on the XRP Ledger reached US$3.04 billion, of which the Argentine electricity token JMWH accounted for nearly 80%; a US SEC broker-rule proposal would apply a 2% capital haircut to qualifying stablecoins; China Energy Engineering Corporation issued RMB 999 million of inter-institutional new-energy REITs; and the revised Swiss FINMA anti-money-laundering ordinance took effect on 1 January 2027.",
+   "items": 7,
+   "english": true
+  },
+  {
+   "category": "edu",
+   "date": "2027-01-01",
+   "href": "brief-edu-20270101.html",
+   "title_zh": "文明大学国际教育周报 · 2027年1月1日",
+   "title_en": "Civilization University · International Education Weekly Brief · 1 January 2027",
+   "summary_zh": "本周（圣诞至元旦假期周）全球高等教育呈现“AI 教育基础设施国家化 + 人才签证双向分化”的格局：中国教育部发布国家高等教育智慧教育平台2.0，上线百余个学科大模型与教学智能体，清华大学同步提出 AI 时代“双车道”评估模式，阿里巴巴向北京大学捐赠以深化 AI 与算力合作；香港理工大学建成全长 150 公里的高速量子晶片加密网络，量子安全从实验室走向城域基建；在人才流动方面，韩国法务部拟允许 STEM 毕业留学生由 D-2 转 E-7 技术签证，而澳大利亚 485 毕业生签证在六周内叠加三项收紧、美国全年持续收紧国际学生政策，传统英语系目的地与亚洲新兴目的地的政策方向进一步分化；瑞士 EPFL 的 SwissCat+ 自主实验室则展示了 AI 驱动科研教育的欧洲样板。",
+   "summary_en": "This week (the Christmas-to-New-Year holiday week), global higher education showed a pattern of \"nationalisation of AI education infrastructure + two-way divergence in talent visas\": China's Ministry of Education released National Smart Education Platform for Higher Education 2.0, launching more than a hundred disciplinary large models and teaching agents, while Tsinghua University proposed a \"two-lane\" assessment model for the AI era, and Alibaba donated to Peking University to deepen cooperation on AI and computing power; Hong Kong Polytechnic University built a high-speed quantum-chip encrypted network with a total length of 150 kilometres, moving quantum security from the laboratory to metropolitan infrastructure; on talent mobility, South Korea's Ministry of Justice plans to allow STEM graduates to switch from the D-2 visa to the E-7 skilled-worker visa, while Australia's subclass 485 graduate visa saw three tightening measures within six weeks and the United States continued to tighten international-student policy throughout the year, further diverging the policy direction of traditional English-speaking destinations and emerging Asian destinations; EPFL's SwissCat+ autonomous laboratory in Switzerland presented a European example of AI-driven research education.",
+   "items": 8,
+   "english": true
+  },
+  {
+   "category": "biogene",
+   "date": "2027-01-01",
+   "href": "brief-biogene-20270101.html",
+   "title_zh": "人类生物基因周报 · 2027年1月1日",
+   "title_en": "Human Bio-Gene Weekly Brief · 1 January 2027",
+   "summary_zh": "跨年假期期间，全球人类生物基因与生命科学领域仍有多项重要进展。产业端，中国尧景基因达成最高25.2亿美元的心脏靶向小核酸药物海外授权合作，沙特批准合源生物与驯鹿生物（IASO Bio）的两款中国CAR-T疗法；法国Quandela与赛多利斯韩国子公司签署量子计算生物制药合作备忘录。学术端，《细胞》发表纽约基因组中心渐冻症多组织基因组资源和斯坦福大学等机构的人体多组织蛋白质图谱；加拿大麦吉尔大学团队在《大脑》报告，多发性硬化患者的脑蛋白组衰老信号可在诊断前约11年出现。香港中文大学推出面向微生态精准医疗和健康老化的AI引擎，英国埃克塞特大学发布人类皮层转录本图谱。",
+   "summary_en": "During the year-end holiday period, the global human bio-gene and life-sciences field still recorded several important developments. On the industry side, China's Yaojing Gene concluded an overseas licensing collaboration for a heart-targeted small-nucleic-acid drug with a potential value of up to US$2.52 billion, and Saudi Arabia approved two Chinese CAR-T therapies from Juventas Cell Therapy and IASO Bio; France's Quandela signed a memorandum of understanding with the Korean subsidiary of Sartorius on quantum computing for biopharmaceuticals. On the academic side, Cell published the New York Genome Center's multi-tissue genomic resource for ALS and a human multi-tissue protein atlas from Stanford University and collaborating institutions; a team at McGill University in Canada reported in Brain that brain-proteome ageing signals in people with multiple sclerosis can appear about 11 years before diagnosis. The Chinese University of Hong Kong launched an AI engine aimed at microbiome precision medicine and healthy ageing, and the University of Exeter in the United Kingdom released a human cortical transcriptome atlas.",
+   "items": 8,
+   "english": true
+  },
   {
    "category": "qe-rwa",
    "date": "2026-12-25",
