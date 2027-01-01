@@ -1,0 +1,62 @@
+{
+ "coverage": "Covering global developments from 25 December 2026 to 1 January 2027",
+ "summary": "During the year-end holiday period, the global human bio-gene and life-sciences field still recorded several important developments. On the industry side, China's Yaojing Gene concluded an overseas licensing collaboration for a heart-targeted small-nucleic-acid drug with a potential value of up to US$2.52 billion, and Saudi Arabia approved two Chinese CAR-T therapies from Juventas Cell Therapy and IASO Bio; France's Quandela signed a memorandum of understanding with the Korean subsidiary of Sartorius on quantum computing for biopharmaceuticals. On the academic side, Cell published the New York Genome Center's multi-tissue genomic resource for ALS and a human multi-tissue protein atlas from Stanford University and collaborating institutions; a team at McGill University in Canada reported in Brain that brain-proteome ageing signals in people with multiple sclerosis can appear about 11 years before diagnosis. The Chinese University of Hong Kong launched an AI engine aimed at microbiome precision medicine and healthy ageing, and the University of Exeter in the United Kingdom released a human cortical transcriptome atlas.",
+ "items": [
+  {
+   "region": "China",
+   "title": "Yaojing Gene signs an overseas licence for a heart-targeted small-nucleic-acid drug, with a potential total deal value of up to US$2.52 billion",
+   "what": "On 29 December 2026, Hotgen Biotech (688068.SH) announced that Beijing Yaojing Gene Technology Co., Ltd., an affiliate it incubated and in which it holds a stake, had signed a global research collaboration and licence agreement with an overseas Company A to jointly advance the development of heart-targeted small-nucleic-acid candidate drugs based on the Kardia Shuttle® heart-targeted delivery platform. After the agreement takes effect, the upfront payment and near-term milestone payments total US$28.5 million; if the relevant programmes are exercised for development, registration and sales and all milestones are achieved, Yaojing Gene is entitled to receive upfront, R&D and potential commercial milestone payments of up to US$2.52 billion.",
+   "why": "The deal shows overseas pharmaceutical companies' interest in a Chinese heart-targeted nucleic-acid drug platform. The gap between the near-term payments and the maximum potential amount is large, and most of the amount depends on subsequent R&D, registration and sales results, so it cannot be treated as realised revenue.",
+   "src": "Sina Finance / Hotgen Biotech announcement (2026-12-29)"
+  },
+  {
+   "region": "China",
+   "title": "The Chinese University of Hong Kong and its spin-off launch the AI microbiome engine YAGI for precision medicine and healthy ageing",
+   "what": "On 29 December 2026, the Faculty of Medicine of the Chinese University of Hong Kong announced that it had worked with its spin-off G-NiiB GenieBiome to develop the microbiome intelligence engine YAGI™ (弦生™). The platform integrates data from more than 25,000 human gut metagenomes and more than 150,000 clinical samples from 15 countries and regions, covering newborns through to adults aged 90. YAGI is used to identify combinations of bacterial species that act synergistically, and will in future study gut microbes associated with cognitive impairment and with age-related muscle, bone and joint degeneration.",
+   "why": "This is a case of a university turning long-accumulated multi-ethnic genomic and clinical data into health applications. Research aimed at ageing-related diseases is still at an exploratory stage and at the stage of preparing for clinical validation.",
+   "src": "Faculty of Medicine, The Chinese University of Hong Kong (2026-12-29)"
+  },
+  {
+   "region": "United States",
+   "title": "New York Genome Center publishes a multi-tissue genomic resource for ALS in Cell, covering whole genomes from 4,746 people",
+   "what": "On 30 December 2026, the New York Genome Center (NYGC) announced that its ALS consortium had published a multi-tissue genomic study of amyotrophic lateral sclerosis (ALS) in Cell. The study integrates whole-genome sequencing data from 4,746 donors, and RNA sequencing data from 2,574 samples taken from 8 brain and spinal-cord regions of 695 donors. The paper abstract shows that the researchers found potentially disease-causing mutations in 15.6% of ALS cases, and reported dysregulation of microglia and T cells in the spinal cord; all data were made public immediately. The study involved 41 clinical and research institutions in 5 countries. Paper: https://doi.org/10.1016/j.cell.2026.11.039",
+   "why": "Large-scale, openly available multi-tissue data linked to clinical information can help explain the genetic and molecular heterogeneity of ALS and provide a shared basis for discovering therapeutic targets.",
+   "src": "New York Genome Center / Cell (2026-12-30)"
+  },
+  {
+   "region": "United States",
+   "title": "Stanford University team maps a human multi-tissue protein atlas, showing that RNA and protein changes do not align",
+   "what": "On 28 December 2026, researchers at Stanford University and collaborating institutions published a study in Cell that quantified more than 10,000 proteins in 720 specimens from 5 tissues in the GTEx project. The study found that sex-related protein differences are highly tissue-dependent, while age-related differences are more often shared across tissues; the study identified nearly 2,000 cis protein quantitative trait loci (cis-pQTLs). Within the same tissue, the correspondence between RNA changes and protein changes across individuals is weak, and some genetic associations found in plasma are also difficult to generalise to tissues.",
+   "why": "The results show that inferring protein changes in human tissues from transcriptome or plasma data alone has limitations, and that interpreting genetic variants needs to take account of tissue and the specific molecular layer.",
+   "src": "Cell / Europe PMC (2026-12-28)"
+  },
+  {
+   "region": "Europe",
+   "title": "French quantum-computing company Quandela signs with Sartorius Korea to test quantum computing in biopharmaceuticals",
+   "what": "According to VentureSquare on 28 December 2026, French photonic quantum-computing company Quandela signed a memorandum of understanding with the Korean subsidiary of bioprocess company Sartorius. The two sides will develop a hybrid model combining Quandela quantum reservoir computing with Sartorius SIMCA multivariate data analysis; the first application is predicting lactate concentration during cell culture. The parties plan to validate it first in Korea and then expand to global markets, including Asia.",
+   "why": "This is an industrial attempt to bring quantum computing into biopharmaceutical production. It is currently only a memorandum of understanding, and the actual effect still needs to be confirmed by comparison with existing analytical models.",
+   "src": "VentureSquare (2026-12-28)"
+  },
+  {
+   "region": "Europe",
+   "title": "University of Exeter releases a human cortical transcriptome atlas covering the periods before and after birth and adulthood",
+   "what": "On 30 December 2026, a team at the University of Exeter in the United Kingdom published a human cerebral-cortex transcriptome atlas in Cell Genomics. The study covered donors from 6 weeks after conception to 83 years of age, and found thousands of new transcripts, with differences in transcript diversity between the prenatal and postnatal cortex. A large number of uncharacterised transcripts have high coding potential, and corresponding peptides were detected in proteomic data. Some newly discovered possible coding sequences overlap with de novo mutations in genes associated with neurodevelopmental disorders. The research team made the cortical transcriptome annotation resource publicly available.",
+   "why": "Coding sequences that may be related to disease still exist outside current genome annotations. A more complete transcript resource can help interpret genetic variants in patients with neurodevelopmental disorders.",
+   "src": "Cell Genomics / Europe PMC (2026-12-30)"
+  },
+  {
+   "region": "International / other",
+   "title": "Saudi Arabia approves two Chinese CAR-T therapies from Juventas Cell Therapy and IASO Bio",
+   "what": "According to reports on 29 December 2026, the Saudi Food and Drug Authority (SFDA) approved on 28 December Juventas Cell Therapy's original CD19 CAR-T product inaticabtagene autoleucel injection (Yorwida®), for adult relapsed or refractory B-cell acute lymphoblastic leukaemia; the report said this is the first China-originated CAR-T product approved in Saudi Arabia. IASO Bio also announced on 29 December that the SFDA had approved its BCMA-targeted CAR-T product FUCASO, for adult patients with relapsed or refractory multiple myeloma who have received at least three prior lines of therapy. FUCASO had previously been approved in mainland China, Macau, Hong Kong and Singapore, and will continue to be manufactured in China and supplied globally. Another source: IASO Bio press release (2026-12-29) https://en.prnasia.com/releases/global/iaso-bio-s-global-expansion-saudi-arabia-saudi-food-and-drug-authority-sfda-approves-equecabtagene-autoleucel-injection-fucaso--561965.shtml",
+   "why": "The approval of two CAR-T therapies covering different blood cancers at around the same time shows that Saudi Arabia is becoming an important entry point for Chinese cell-therapy companies into the Middle East market, and also highlights the importance of cross-border manufacturing and cold-chain supply capability.",
+   "src": "Tencent News / Huaxia Times (2026-12-29)"
+  },
+  {
+   "region": "International / other",
+   "title": "McGill University team finds brain-proteome ageing signals in multiple sclerosis can precede diagnosis by about 11 years",
+   "what": "On 26 December 2026, researchers at the Montreal Neurological Institute (McGill University) in Canada and collaborating institutions published a study in Brain. Using 2,919 plasma proteins from 40,467 UK Biobank participants without multiple sclerosis, the team built proteomic-age models for the whole body and for 18 organs, and evaluated them in 451 people with multiple sclerosis and 4,510 matched controls. Proteomic ageing was accelerated in the patients, most markedly in the brain (+2.54 years); the difference in brain-proteome ageing began to appear about 11 years before diagnosis and was validated in an independent cohort.",
+   "why": "Organ-specific blood-protein ageing measures may help identify disease-related changes before clinical diagnosis. The study concerns a specific disease population and does not yet mean that these measures can be used for routine diagnosis.",
+   "src": "Brain / Europe PMC (2026-12-26)"
+  }
+ ]
+}
